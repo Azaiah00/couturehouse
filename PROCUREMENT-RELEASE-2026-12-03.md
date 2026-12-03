@@ -7,3 +7,11 @@ Direction: retain Couture House typography, black/paper/acid palette and real pr
 Facts: owner-confirmed names, roles, three years, Virginia LLC and DC headquarters and business address. No invented metrics, nonprofit project history, insurance, certifications, portraits or client contact permissions. Emblazon remains excluded from public work under existing permission restriction. Washington WizKids removed from curated public project list per owner preference. Reference details remain private.
 
 Validation: production static build, 12 tests, TypeScript, targeted ESLint and 523 internal-link checks across 19 routes pass. New responsive CSS uses single-column mobile layouts and 44px actions. Browser control was unavailable, so rendered desktop/mobile and interaction QA remains unverified. No bid submitted or outreach sent.
+
+## Agency preview correction
+
+Replaced the Magic Coils campaign artwork on /organizations/ with the existing homepage capture, and selected the updated Sacrificial Conversations homepage PNG instead of the older WebP capture on that page and its linked case study. These files contain different designs despite sharing a basename.
+
+Replaced cover cropping and conflicting mobile ratios with a responsive 16:9 frame using contain sizing, preserving the complete screenshot at every breakpoint. No screenshots were retouched or fabricated. Existing case-study links and descriptive text remain intact.
+
+Preview-fix validation: static production build, all 12 existing tests, TypeScript and targeted ESLint pass. All three selected captures and their 11 responsive variants preserve their original proportions; generated HTML contains the correct assets. Browser access remains unavailable, so desktop/mobile visual confirmation is pending.
