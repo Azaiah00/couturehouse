@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 
 export default function SiteFooter() {
   return (
-    <footer>
+    <footer className="site-footer">
       <a className="footer-logo-link" href="/" aria-label="Couture House home"><Image src="/brand/footer-logo.png" alt="Couture House" width={267} height={244} sizes="224px" unoptimized /></a>
       <p>Digital atelier for Black-owned salons, stylists, hair-care brands and culture.</p>
       <div>

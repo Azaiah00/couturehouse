@@ -5,6 +5,7 @@ import { ensureAnalytics, measurementId, trackEvent } from "./analytics-events";
 
 export default function Analytics() {
   useEffect(() => {
+    if (["localhost", "127.0.0.1"].includes(window.location.hostname)) return;
     ensureAnalytics();
 
     const loadTag = () => {

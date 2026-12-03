@@ -33,7 +33,7 @@
 }
 .beauty-first-copy h1 {
   margin: 0;
-  font: 800 clamp(3.5rem, 6.55vw, 7rem)/.97 var(--font-sans);
+  font: 800 clamp(3.5rem, 5.7vw, 6rem)/.97 var(--font-sans);
   letter-spacing: -.065em;
 }
 .beauty-first-copy h1 > span,

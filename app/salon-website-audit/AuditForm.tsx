@@ -68,7 +68,7 @@ export default function AuditForm() {
         <Check aria-hidden="true" />
         <span>Request received</span>
         <h2>Your website is in the studio.</h2>
-        <p>We&apos;ll reply within 24 hours to confirm the next steps and when to expect your three-point review of trust, booking and discovery. If the opportunity looks like a strong fit, we may also invite you to a short conversation about the next step.</p>
+        <p>We&apos;ll reply to confirm the next steps and when to expect your three-point review of trust, booking and discovery. If the opportunity looks like a strong fit, we may also invite you to a short conversation about the next step.</p>
       </div>
     );
   }

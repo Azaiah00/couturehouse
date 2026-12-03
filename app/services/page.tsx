@@ -3,7 +3,6 @@ import ReviewInvitation from "../components/ReviewInvitation";
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
 import BeforeAfterSlider from "../BeforeAfterSlider";
-import AutoPlayVideo from "../AutoPlayVideo";
 import ClickToPlayVideo from "../ClickToPlayVideo";
 import PageSoundtrack from "../PageSoundtrack";
 import SiteFooter from "../SiteFooter";
@@ -20,6 +19,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: "/og-v2.png", width: 1536, height: 1024, alt: "Couture House digital services for salons and hair-care brands" }],
   },
+  twitter: { card: "summary_large_image", title: "Salon Website Design, Booking & Automation | Couture House Co.", description: "Websites, booking journeys, commerce, automation and content systems for salons, stylists and hair-care brands.", images: ["/og-v2.png"] },
 };
 
 const services = [
@@ -104,7 +104,7 @@ export default function ServicesPage() {
         </header>
         <div className="service-motion-grid">
           <figure>
-            <AutoPlayVideo src="/services/sacrificial-conversations-reel-01.mp4" ariaLabel="Sacrificial Conversations editorial campaign reel" />
+            <ClickToPlayVideo src="/services/sacrificial-conversations-reel-01.mp4" poster="/services/sacrificial-conversations-reel-01-poster.webp" ariaLabel="Sacrificial Conversations editorial campaign reel" />
             <figcaption><span>01</span> Editorial motion / Sacrificial Conversations</figcaption>
           </figure>
           <figure>

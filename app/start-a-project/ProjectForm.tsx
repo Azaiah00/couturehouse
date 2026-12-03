@@ -20,7 +20,7 @@ export default function ProjectForm() {
         const normalized = service.toLowerCase();
         return normalized === requestedService ||
           (requestedService === "content" && normalized === "content + music") ||
-          (requestedService === "workflows" && normalized === "workflows + automation");
+          (["workflows", "booking-suite"].includes(requestedService ?? "") && normalized === "workflows + automation");
       });
       if (match) setSelectedServices([match]);
     }, 0);
@@ -102,7 +102,7 @@ export default function ProjectForm() {
 
       <div className="project-form-submit">
         <div aria-live="polite">
-          {status === "success" ? <p className="form-success">Your brief was received. We&apos;ll reply within 24 hours with the next step.</p> : null}
+          {status === "success" ? <p className="form-success">Your brief was received. We&apos;ll reply with the next step.</p> : null}
           {status === "error" ? <p className="form-error">The form could not send just now. Please email <a href="mailto:hello@couturehouse.co">hello@couturehouse.co</a>.</p> : null}
           {status === "idle" || status === "sending" ? <p>Your message is securely submitted to the Couture House studio.</p> : null}
         </div>

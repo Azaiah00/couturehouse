@@ -26,8 +26,6 @@ const website = {
   "@id": "https://couturehouse.co/#website",
   url: "https://couturehouse.co/",
   name: "Couture House Co.",
-  legalName: "Real Advancement LLC",
-  telephone: "+1-703-399-4394",
   publisher: { "@id": "https://couturehouse.co/#organization" },
   inLanguage: "en-US",
 };

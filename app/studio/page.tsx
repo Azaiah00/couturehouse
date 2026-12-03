@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: "/og-v2.png", width: 1536, height: 1024, alt: "Couture House digital atelier for hair, beauty and culture" }],
   },
+  twitter: { card: "summary_large_image", title: "Hair & Beauty Digital Studio | Couture House Co.", description: "Meet the digital atelier creating human-centered websites, booking experiences, automations and content for hair, beauty and culture.", images: ["/og-v2.png"] },
 };
 
 const principles = [
@@ -66,7 +67,7 @@ export default function StudioPage() {
         <div className="studio-orbit studio-orbit-large" aria-hidden="true"><i /></div>
         <div className="studio-orbit studio-orbit-small" aria-hidden="true"><i /></div>
         <div className="studio-meta">
-          <span>Washington, DC / Remote collaboration</span>
+          <span>East Coast studio / Remote collaboration</span>
           <span>Strategy / Design / Development / Motion</span>
         </div>
         <div className="studio-title-wrap">

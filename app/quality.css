@@ -1,0 +1,99 @@
+/* December 3 QA fixes: readable controls, keyboard access and small-screen reflow. */
+.site-nav .wordmark, .site-nav .nav-cta, .site-nav .nav-links > a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.skip-link {
+  position: fixed;
+  z-index: 200;
+  left: 1rem;
+  top: 1rem;
+  padding: .8rem 1.2rem;
+  min-height: 44px;
+  background: #d8ff62;
+  color: #101010;
+  font-size: 1rem;
+  font-weight: 700;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; outline: 3px solid #101010; outline-offset: 3px; }
+main h1 { scroll-margin-top: 7rem; }
+.revival-comparison-media:focus-within { outline: 3px solid #a83422; outline-offset: 6px; }
+.project-form input:focus-visible, .project-form select:focus-visible, .project-form textarea:focus-visible,
+.audit-form input:focus-visible, .audit-form select:focus-visible, .audit-form textarea:focus-visible {
+  outline: 3px solid #a83422;
+  outline-offset: 4px;
+}
+.project-form label > span, .audit-form label > span,
+.project-form .project-form-consent > span, .audit-consent > span,
+.project-form-services legend { font-size: .875rem; line-height: 1.6; letter-spacing: .025em; }
+.project-form input, .project-form select, .project-form textarea,
+.audit-form input, .audit-form select, .audit-form textarea { font-size: 1rem; }
+.project-form-services button, .project-form-submit button, .audit-form-action button { min-height: 44px; font-size: .9375rem; }
+.project-form-consent, .audit-consent { min-height: 44px; align-items: start; }
+.click-video > video:focus-visible { outline: 3px solid #d8ff62; outline-offset: -5px; }
+.motion-control {
+  position: relative;
+  display: block;
+  margin: 0 1.25rem max(1.25rem, env(safe-area-inset-bottom));
+  min-height: 44px;
+  padding: .65rem .9rem;
+  border: 1px solid #827e75;
+  border-radius: 0;
+  background: #101010;
+  color: #f1eee7;
+  font: 600 .875rem/1.4 var(--font-sans);
+  cursor: pointer;
+}
+.motion-control:focus-visible { outline: 3px solid #edafd0; outline-offset: 4px; }
+.motion-control:disabled { cursor: default; }
+html[data-motion="paused"] *, html[data-motion="paused"] *::before, html[data-motion="paused"] *::after {
+  animation-play-state: paused !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+html[data-motion="paused"] .cursor-glow { display: none; }
+.site-footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
+@media (max-width: 900px) {
+  .mobile-navigation { height: 100dvh; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+  .mobile-navigation-links { margin-block: 1.25rem; flex-shrink: 0; }
+  .mobile-navigation-foot { flex-shrink: 0; padding-bottom: 4rem; }
+  .mobile-navigation-kicker, .mobile-navigation-foot a { font-size: .875rem; }
+}
+@media (max-width: 620px) {
+  .site-nav .nav-cta { font-size: .8125rem; letter-spacing: .025em; padding: .65rem .75rem; }
+  .site-nav .nav-cta svg { width: 1rem; height: 1rem; }
+  .site-nav { gap: .35rem; }
+}
+@media (max-width: 350px) {
+  .site-nav .nav-cta { font-size: .75rem; padding-inline: .6rem; gap: .35rem; }
+  .site-nav .nav-cta svg { display: none; }
+}
+
+.audit-form .audit-consent > span { font-size: .875rem !important; line-height: 1.6; letter-spacing: 0; }
+
+/* Reflow fixes confirmed at 320px and 390px. */
+main :where(section, article, header, figure, div) { min-width: 0; }
+@media (max-width: 760px) {
+  main :is(h1, h2, h3) { overflow-wrap: anywhere; }
+  .partnership-head { grid-template-columns: minmax(0, 1fr); }
+  .partnership-head h2 { font-size: clamp(2.1rem, 9.5vw, 4rem); }
+  .audit-faq { grid-template-columns: minmax(0, 1fr); }
+  .audit-faq > * { max-width: 100%; }
+  .case-study-hero h1 { font-size: clamp(2.15rem, 9.8vw, 3.8rem); }
+  .service-landing-hero h1 { font-size: clamp(2.25rem, 10.5vw, 4rem); }
+  .legal-content h1 { font-size: clamp(2.5rem, 12vw, 4.5rem); }
+  .booking-suite-demo-head h2 { font-size: clamp(2rem, 9vw, 3.8rem); }
+  .engagement-flow h2 { font-size: clamp(2rem, 9.5vw, 3.8rem); }
+}
+@media (min-width: 761px) {
+  .case-copy h2 { font-size: clamp(3.5rem, 6.4vw, 5.75rem); }
+  .partnership-chapter-copy h3 { font-size: clamp(2rem, 3.2vw, 3rem); }
+  .revival-service-copy h2 { font-size: clamp(3rem, 5.2vw, 4.7rem); }
+  .audit-faq h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); }
+  .studio-editorial-copy h2 { font-size: clamp(2.8rem, 5.2vw, 4.75rem); }
+}
+@media (min-width: 761px) and (max-width: 1000px) {
+  .service-detail-title h2 { font-size: 2.5rem; overflow-wrap: anywhere; }
+}

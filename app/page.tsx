@@ -6,7 +6,6 @@ import { useEffect } from "react";
 import { ArrowUpRight, Sparkles } from "lucide-react";
 import Image from "./components/StaticImage";
 import AllThingsLocsPreview from "./AllThingsLocsPreview";
-import AutoPlayVideo from "./AutoPlayVideo";
 import ClickToPlayVideo from "./ClickToPlayVideo";
 import PageSoundtrack from "./PageSoundtrack";
 import SiteFooter from "./SiteFooter";
@@ -148,8 +147,7 @@ export default function Home() {
         <div>
           <span>MAGIC COILS</span><i><Sparkles aria-hidden="true" /></i><span>BEVERLY&apos;S</span><i><Sparkles aria-hidden="true" /></i>
           <span>THE DREADLOCKS SALON</span><i><Sparkles aria-hidden="true" /></i><span>DIVINE TEXTURES</span><i><Sparkles aria-hidden="true" /></i>
-          <span>MAJESTIC</span><i><Sparkles aria-hidden="true" /></i><span>SODIQ YUSUFF</span><i><Sparkles aria-hidden="true" /></i>
-          <span>WASHINGTON WIZKIDS</span>
+          <span>MAJESTIC</span><i><Sparkles aria-hidden="true" /></i><span>SODIQ YUSUFF</span>
         </div>
       </section>
 
@@ -225,8 +223,6 @@ export default function Home() {
               </div>
               {project.title === "All Things Locs" ? (
                 <AllThingsLocsPreview />
-              ) : project.video ? (
-                <AutoPlayVideo src={project.video} ariaLabel={`${project.title} website motion preview`} />
               ) : (
                 <Image
                   className="website-preview-image"

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "../components/StaticImage";
 import { ArrowUpRight } from "lucide-react";
 import AllThingsLocsPreview from "../AllThingsLocsPreview";
-import AutoPlayVideo from "../AutoPlayVideo";
 import ClickToPlayVideo from "../ClickToPlayVideo";
 import BeforeAfterSlider from "../BeforeAfterSlider";
 import PageSoundtrack from "../PageSoundtrack";
@@ -20,6 +19,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: "/og-v2.png", width: 1536, height: 1024, alt: "Couture House hair and beauty digital portfolio" }],
   },
+  twitter: { card: "summary_large_image", title: "Hair & Beauty Web Design Portfolio | Couture House Co.", description: "Explore salon websites, hair-care commerce, booking journeys, campaigns and content created by Couture House Co.", images: ["/og-v2.png"] },
 };
 
 const work = [
@@ -100,7 +100,7 @@ export default function WorkPage() {
             <article className="work-index-card" key={project.title}>
               <a href={project.url} target="_blank" rel="noreferrer" data-track="portfolio_click" data-project={project.title}>
                 <div className="work-index-media" style={{ aspectRatio: project.previewAspect }}>
-                  {project.title === "All Things Locs" ? <AllThingsLocsPreview /> : project.video ? <AutoPlayVideo src={project.video} ariaLabel={`${project.title} website preview`} /> : <Image className="website-preview-image" src={project.image} alt={`${project.title} website preview`} width={project.width} height={project.height} sizes="(max-width: 760px) 100vw, 50vw" unoptimized style={{ objectPosition: project.position }} />}
+                  {project.title === "All Things Locs" ? <AllThingsLocsPreview /> : <Image className="website-preview-image" src={project.image} alt={`${project.title} website preview`} width={project.width} height={project.height} sizes="(max-width: 760px) 100vw, 50vw" unoptimized style={{ objectPosition: project.position }} />}
                   <span>View live <ArrowUpRight aria-hidden="true" /></span>
                 </div>
                 <div className="work-index-info"><span>{project.number}</span><div><h3>{project.title}</h3><p>{project.type}</p><small>{project.scope}</small>{project.number === "03" && <p className="project-context">Earlier website shown. The live site now presents Teddy Chisom, The Hair Care King, at Beverly’s.</p>}</div></div>
@@ -146,7 +146,7 @@ export default function WorkPage() {
       <section className="full-film section-pad" aria-labelledby="full-film-title">
         <div className="full-film-head">
           <div><span className="kicker">Couture House / Campaign film</span><h2 id="full-film-title">SEE THE<br /><em>WHOLE WORLD.</em></h2></div>
-          <p>The complete moving image behind the homepage opening, kept here as an intentional click-to-play feature instead of a second automatic download.</p>
+          <p>A Couture House campaign film, available here as an intentional click-to-play feature.</p>
         </div>
         <div className="full-film-frame"><ClickToPlayVideo src="/brand/hero-video.mp4" poster="/brand/full-campaign-film-poster-v2.webp" ariaLabel="Couture House full campaign film" /></div>
       </section>

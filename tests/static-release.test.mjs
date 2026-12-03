@@ -41,3 +41,18 @@ test("static deployment includes redirect and review discovery paths", async () 
   const work = await read('work/index.html');
   assert.ok(work.indexOf('id="websites"') < work.indexOf('id="campaigns"'));
 });
+
+test("every page shares its own canonical URL and consistent social copy", async () => {
+  const routes = JSON.parse(await readFile(new URL("../scripts/routes.json", import.meta.url), "utf8"));
+  const meta = (html, key) => {
+    const tag = [...html.matchAll(/<meta\b[^>]*>/g)].find(([tag]) => tag.includes(`property="${key}"`) || tag.includes(`name="${key}"`))?.[0];
+    return tag?.match(/content="([^"]*)"/)?.[1];
+  };
+  for (const { path } of routes) {
+    const html = await read(`${path.slice(1)}index.html`);
+    assert.equal(meta(html, "og:url"), `https://couturehouse.co${path}`, path);
+    assert.ok(meta(html, "og:title"), path);
+    assert.equal(meta(html, "twitter:title"), meta(html, "og:title"), path);
+    assert.equal(meta(html, "twitter:description"), meta(html, "og:description"), path);
+  }
+});

@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: "/audit/salon-audit-hero-v1.png", width: 1122, height: 1402, alt: "Couture House salon website review" }],
   },
+  twitter: { card: "summary_large_image", title: "Is Your Salon Website Ready for Your Next Client?", description: "Get three focused observations about trust, booking and discovery from Couture House Co.", images: ["/audit/salon-audit-hero-v1.png"] },
 };
 
 const dimensions = [
@@ -25,7 +26,7 @@ const dimensions = [
 ];
 
 const faqs = [
-  ["When will I hear from you?", "We’ll reply within 24 hours of receiving your request to confirm the next steps and when to expect your review."],
+  ["When will I hear from you?", "We’ll confirm the next steps and when to expect your review by email."],
   ["Is this an automated website score?", "No. Couture House reviews the visible website, mobile journey, Instagram and booking path, then sends three focused human observations."],
   ["Will you redesign the website for free?", "No. The review identifies the first opportunities. Strategy, design, development and implementation are separate engagements."],
   ["Will the review be posted publicly?", "No. A submission is private. Public teardowns or case studies require separate approval."],
@@ -60,7 +61,7 @@ export default function SalonWebsiteAuditPage() {
       </section>
 
       <section className="audit-request section-pad" id="request-review" aria-labelledby="audit-request-title">
-        <div className="audit-request-intro"><span className="kicker">Your website / Our eyes</span><h2 id="audit-request-title">SEND THE LINK.<br /><em>WE'LL FIND THE SIGNAL.</em></h2><p>This is for active salon, stylist and textured-hair businesses that want a more credible, useful and ownable digital presence. We’ll reply within 24 hours to confirm the next steps and review timing.</p><ul><li>Three focused observations</li><li>One genuine strength to build on</li><li>A clear next-step recommendation</li></ul></div>
+        <div className="audit-request-intro"><span className="kicker">Your website / Our eyes</span><h2 id="audit-request-title">SEND THE LINK.<br /><em>WE&apos;LL FIND THE SIGNAL.</em></h2><p>This is for active salon, stylist and textured-hair businesses that want a more credible, useful and ownable digital presence. We’ll reply to confirm the next steps and review timing.</p><ul><li>Three focused observations</li><li>One genuine strength to build on</li><li>A clear next-step recommendation</li></ul></div>
         <AuditForm />
       </section>
 

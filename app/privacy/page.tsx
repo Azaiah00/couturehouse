@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
+import { buildPageMetadata } from "../metadata";
 import SiteFooter from "../SiteFooter";
 import SiteNav from "../SiteNav";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy | Couture House Co.",
-  description: "How Couture House Co. handles information submitted through couturehouse.co.",
-  alternates: { canonical: "/privacy/" },
-};
+export const metadata = buildPageMetadata("Privacy Policy | Couture House Co.", "How Couture House Co. handles information submitted through couturehouse.co.", "/privacy/");
 
 export default function PrivacyPage() {
   return (

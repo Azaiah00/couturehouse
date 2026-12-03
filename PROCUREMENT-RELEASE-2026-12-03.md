@@ -31,3 +31,13 @@ Fred approved publication of the reviewed hero on December 3. Keeps “Distincti
 New CSS is scoped to the hero. Website screenshots retain their proportions. At widths up to 1100px the image composition uses normal grid flow with a small overlap at the lower edge, so wrapping labels do not move the website panel up over the portrait. Uses stills, explicit dimensions, 44px minimum actions and existing fonts; no new media library, account or service.
 
 The reviewed source passed the static production build, all 12 regression tests, TypeScript and targeted ESLint. Opaque text/background color pairs exceed 4.5:1. Browser/device visual and keyboard QA remains unperformed because browser access was unavailable; that limitation was disclosed before approval. No claims of full device validation.
+
+## Public location and address privacy
+
+At Fred’s request, removed the full street, suite and ZIP from the public organization page. Homepage and studio hero location labels now say “East Coast studio.” Business details retain only “Headquartered in Washington, DC.” Private business/proposal/contract records are not changed.
+
+## Full website QA and responsive corrections
+
+Owner requested complete QA and mobile fixes alongside address privacy. Simplified homepage metadata to “Design + Development”; the public organization page retains only East Coast / Washington, DC headquarters. Fixed phone/tablet/desktop heading overflow, short-screen menu scrolling, tap targets, form readability/focus, skip navigation, media activation/focus and animation pause controls. Active automatic video previews are now still/click-to-play proof. Corrected booking inquiry context, stale podcast/film copy, unverified response deadlines, social metadata across seven pages, sitemap dates and schema properties. Added a branded missing-page document and site-wide social metadata regression coverage.
+
+Validated all 19 routes at 320/390/768/1440px (76 checks), 556 internal links/anchors and 113 image references. Tested both forms with local success/error responses and both interactive demonstrations. Build, 13 tests, TypeScript and targeted lint pass. Actual iPhone Safari/Android Chrome, fresh production inbox delivery and current field performance remain unverified; PageSpeed returned HTTP429. Detailed local audit evidence is retained with the website project.

@@ -4,8 +4,7 @@ export default function BeautyFirstHero() {
   return (
     <section className="beauty-first-hero" id="top" aria-labelledby="beauty-first-title">
       <div className="beauty-first-meta">
-        <span>Washington, DC / Design + development</span>
-        <span>Hair. Beauty. Culture.</span>
+        <span>Design + Development</span>
       </div>
 
       <div className="beauty-first-layout">

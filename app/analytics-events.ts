@@ -9,7 +9,7 @@ declare global {
 }
 
 export function ensureAnalytics() {
-  if (typeof window === "undefined") return;
+  if (typeof window === "undefined" || ["localhost", "127.0.0.1"].includes(window.location.hostname)) return;
   window.dataLayer ??= [];
   // Google's command queue consumes Arguments objects, not arrays of arguments.
   window.gtag ??= function () {

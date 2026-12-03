@@ -1,19 +1,7 @@
-import AutoPlayVideo from "./AutoPlayVideo";
+import Image from "./components/StaticImage";
 
 export default function AllThingsLocsPreview() {
-  return (
-    <div className="all-things-locs-preview" aria-label="All Things Locs website preview with a moving hero">
-      <AutoPlayVideo src="/portfolio/all-things-locs-hero.mp4" ariaHidden />
-      <div className="all-things-locs-shade" aria-hidden="true" />
-      <div className="all-things-locs-nav" aria-hidden="true">
-        <span className="all-things-locs-logo">2TITEXPERIENCE<small>TAÉ · OWNER &amp; THE LOC FAIRY</small></span>
-        <span className="all-things-locs-links">HOME&nbsp;&nbsp;&nbsp; ABOUT&nbsp;&nbsp;&nbsp; SERVICES&nbsp;&nbsp;&nbsp; GALLERY&nbsp;&nbsp;&nbsp; FAQ</span>
-        <span className="all-things-locs-book">BOOK NOW</span>
-      </div>
-      <div className="all-things-locs-copy" aria-hidden="true">
-        <small>TAÉ &amp; THE DREAM TEAM · OAKLAND, CALIFORNIA</small>
-        <strong>ALL THINGS LOCS</strong>
-      </div>
-    </div>
-  );
+  return <div className="all-things-locs-preview">
+    <Image src="/portfolio/two-tit-experience.png" alt="All Things Locs website homepage" width={1905} height={848} sizes="(max-width:760px) 100vw, 65vw" unoptimized style={{width:"100%",height:"100%",objectFit:"contain"}} />
+  </div>;
 }

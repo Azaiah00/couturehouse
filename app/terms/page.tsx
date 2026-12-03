@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
+import { buildPageMetadata } from "../metadata";
 import SiteFooter from "../SiteFooter";
 import SiteNav from "../SiteNav";
 
-export const metadata: Metadata = {
-  title: "Website Terms | Couture House Co.",
-  description: "Terms for using the Couture House Co. website and portfolio.",
-  alternates: { canonical: "/terms/" },
-};
+export const metadata = buildPageMetadata("Website Terms | Couture House Co.", "Terms for using the Couture House Co. website and portfolio.", "/terms/");
 
 export default function TermsPage() {
   return (

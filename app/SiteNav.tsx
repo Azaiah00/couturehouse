@@ -44,7 +44,23 @@ export default function SiteNav() {
     };
   }, [open]);
 
+  useEffect(() => {
+    const desktop = window.matchMedia("(min-width: 901px)");
+    const closeOnDesktop = () => { if (desktop.matches) setOpen(false); };
+    desktop.addEventListener("change", closeOnDesktop);
+    return () => desktop.removeEventListener("change", closeOnDesktop);
+  }, []);
+
   return (
+    <>
+    <a className="skip-link" href="#page-content" onClick={(event) => {
+      const heading = document.querySelector<HTMLElement>("main h1");
+      if (!heading) return;
+      event.preventDefault();
+      heading.tabIndex = -1;
+      heading.focus();
+      heading.scrollIntoView({ block: "start" });
+    }}>Skip to content</a>
     <nav className={`site-nav${open ? " menu-is-open" : ""}`} aria-label="Primary navigation">
       <a className="wordmark" href="/" aria-label="Couture House home">
         <Image className="nav-logo" src="/brand/footer-logo.png" alt="" width={267} height={244} sizes="92px" priority unoptimized />
@@ -76,5 +92,7 @@ export default function SiteNav() {
         </div>
       </div>
     </nav>
+    <span id="page-content" tabIndex={-1} />
+    </>
   );
 }

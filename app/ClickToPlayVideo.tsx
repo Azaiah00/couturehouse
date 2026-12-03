@@ -2,7 +2,7 @@
 
 import { Play } from "lucide-react";
 import Image from "./components/StaticImage";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type ClickToPlayVideoProps = {
   src: string;
@@ -18,11 +18,19 @@ export default function ClickToPlayVideo({
   className = "",
 }: ClickToPlayVideoProps) {
   const [active, setActive] = useState(false);
+  const videoRef = useRef<HTMLVideoElement>(null);
+  useEffect(() => { if (active) videoRef.current?.focus(); }, [active]);
 
   return (
     <div className={`click-video ${active ? "is-active" : ""} ${className}`.trim()}>
       {active ? (
-        <video controls autoPlay muted playsInline preload="metadata" poster={poster} aria-label={ariaLabel}>
+        <video ref={videoRef} tabIndex={0} controls autoPlay muted playsInline preload="metadata" poster={poster} aria-label={ariaLabel} onKeyDown={(event) => {
+          if (event.key !== " ") return;
+          event.preventDefault();
+          const video = event.currentTarget;
+          if (video.paused) void video.play().catch(() => undefined);
+          else video.pause();
+        }}>
           <source src={src} type="video/mp4" />
         </video>
       ) : (

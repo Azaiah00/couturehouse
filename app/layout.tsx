@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import "./partners.css";
 import "./beauty-first-hero.css";
+import "./quality.css";
+import MotionControl from "./MotionControl";
 import Analytics from "./Analytics";
 import StructuredData from "./StructuredData";
 
@@ -64,7 +66,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body><StructuredData /><Analytics />{children}</body>
+      <body><StructuredData /><Analytics />{children}<MotionControl /></body>
     </html>
   );
 }
