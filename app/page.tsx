@@ -1,8 +1,9 @@
 "use client";
 
 import ReviewInvitation from "./components/ReviewInvitation";
+import BeautyFirstHero from "./components/BeautyFirstHero";
 import { useEffect } from "react";
-import { ArrowDown, ArrowUpRight, Sparkles } from "lucide-react";
+import { ArrowUpRight, Sparkles } from "lucide-react";
 import Image from "./components/StaticImage";
 import AllThingsLocsPreview from "./AllThingsLocsPreview";
 import AutoPlayVideo from "./AutoPlayVideo";
@@ -131,41 +132,7 @@ export default function Home() {
 
       <SiteNav />
 
-      <section className="hero" id="top">
-        <AutoPlayVideo className="hero-video" src="/brand/hero-loop-v2.mp4" poster="/brand/hero-poster.webp" priority posterOnlyOnMobile ariaHidden />
-        <div className="hero-shade" aria-hidden="true" />
-        <div className="hero-orbit orbit-one" aria-hidden="true" />
-        <div className="hero-orbit orbit-two" aria-hidden="true" />
-
-        <div className="hero-meta">
-          <span>New York / Everywhere</span>
-          <span>Digital atelier for hair, beauty &amp; culture</span>
-        </div>
-
-        <div className="hero-lockup">
-          <p className="hero-eyebrow">Websites / Apps / Automations / Content</p>
-          <h1 className="hero-title" aria-label="Digital worlds for hair, beauty and culture.">
-            <span className="hero-line line-one">Digital worlds</span>
-            <span className="hero-line line-two">for <em>hair, beauty</em></span>
-            <span className="hero-line line-three">&amp; culture.</span>
-          </h1>
-          <div className="hero-deck">
-            <div className="hero-actions">
-              <a className="hero-primary" href="#work">
-                View selected work <ArrowDown className="inline-icon" aria-hidden="true" />
-              </a>
-              <a
-                className="hero-secondary"
-                href="/start-a-project/"
-              >
-                Start a project <ArrowUpRight className="inline-icon" aria-hidden="true" />
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <p className="hero-signature">Websites and booking experiences for Black-owned salons, stylists and hair-care brands.</p>
-      </section>
+      <BeautyFirstHero />
 
       <section className="ticker" aria-label="Our capabilities">
         <div className="ticker-track">

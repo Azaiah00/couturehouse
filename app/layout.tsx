@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import "./partners.css";
+import "./beauty-first-hero.css";
 import Analytics from "./Analytics";
 import StructuredData from "./StructuredData";
 

@@ -40,8 +40,9 @@ test("server-renders the Couture House experience", async () => {
   const html = await response.text();
   assert.doesNotMatch(html, developmentPreviewMeta);
   assert.match(html, /<title>Couture House Co\./i);
-  assert.match(html, /Digital worlds/);
-  assert.match(html, /aria-label="Digital worlds for hair, beauty and culture\."/);
+  assert.match(html, /aria-label="Distinctive websites\. Clear next moves\."/);
+  assert.match(html, /salons, stylists and beauty brands/);
+  assert.match(html, /href="\/organizations\/"/);
   assert.match(html, /WORK THAT/);
   assert.match(html, /Beauty meets business/);
   assert.match(html, /Explore services in detail/);
@@ -71,7 +72,7 @@ test("defers noncritical video, audio, and image loading", async () => {
   assert.match(clickVideo, /onClick=\{\(\) => setActive\(true\)\}/);
   assert.match(soundtrack, /preload="none"/);
   assert.doesNotMatch(soundtrack, /<audio[^>]*autoPlay/);
-  assert.match(page, /hero-video[\s\S]*priority posterOnlyOnMobile ariaHidden/);
+  assert.doesNotMatch(await (await render()).text(), /hero-loop-v2\.mp4/);
   assert.match(page, /website-preview-image[\s\S]*sizes="\(max-width: 760px\) 100vw, 65vw"[\s\S]*unoptimized/);
   assert.match(work, /website-preview-image[\s\S]*sizes="\(max-width: 760px\) 100vw, 50vw"[\s\S]*unoptimized/);
   assert.doesNotMatch(services, /<BeforeAfterSlider[\s\S]*\bpriority\b[\s\S]*\/>/);

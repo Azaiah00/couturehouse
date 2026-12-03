@@ -23,3 +23,11 @@ Removed Frederick’s LinkedIn link from the organization and agency team sectio
 ## Link-preview copy
 
 Updated homepage and organization-page titles and descriptions to make shared links explain the studio’s services and invitation clearly. Titles and descriptions are synchronized across regular metadata, Open Graph and Twitter cards; added the studio site name to Open Graph metadata. Existing preview artwork is retained. No new credentials, claims or services added.
+
+## Approved beauty-first homepage hero
+
+Fred approved publication of the reviewed hero on December 3. Keeps “Distinctive websites. Clear next moves.” and puts salons, stylists and beauty brands at the center of the copy. Uses the existing Magic Coils campaign still alongside its completed storefront capture; organizations and agencies have a supporting link. Corrects the hero location to Washington, DC.
+
+New CSS is scoped to the hero. Website screenshots retain their proportions. At widths up to 1100px the image composition uses normal grid flow with a small overlap at the lower edge, so wrapping labels do not move the website panel up over the portrait. Uses stills, explicit dimensions, 44px minimum actions and existing fonts; no new media library, account or service.
+
+The reviewed source passed the static production build, all 12 regression tests, TypeScript and targeted ESLint. Opaque text/background color pairs exceed 4.5:1. Browser/device visual and keyboard QA remains unperformed because browser access was unavailable; that limitation was disclosed before approval. No claims of full device validation.
