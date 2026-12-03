@@ -3,7 +3,7 @@ import SiteFooter from "../SiteFooter";
 import Image from "../components/StaticImage";
 import { ArrowUpRight } from "lucide-react";
 import { buildPageMetadata } from "../metadata";
-export const metadata = buildPageMetadata("Websites for Organizations & Agency Partners | Couture House Co.", "Meet the design and development team. Explore completed work, scoped website engagements, and agency design partnerships.", "/organizations/");
+export const metadata = buildPageMetadata("Couture House Co. | Websites for Organizations & Agencies", "Custom website design and development for organizations and agency partners. See completed projects, meet our team and discuss your next brief.", "/organizations/");
 const projects = [
  {name:"Majestic Contracting",type:"Services / Audience pathways",image:"/portfolio/majestic-contracting-preview.png",width:1234,height:712,copy:"Residential, commercial and public-sector services organized into distinct paths with reusable layouts and a clear inquiry route.",href:"/case-studies/majestic-contracting/"},
  {name:"Magic Coils",type:"Commerce / Content discovery",image:"/portfolio/magic-coils-updated.webp",width:1905,height:848,copy:"A completed storefront redesign connecting product collections, education, campaign content and purchase paths.",href:"/case-studies/magic-coils/"},

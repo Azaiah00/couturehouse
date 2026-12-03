@@ -4,9 +4,9 @@ import "./partners.css";
 import Analytics from "./Analytics";
 import StructuredData from "./StructuredData";
 
-const title = "Couture House Co. | Digital Solutions for Hair, Beauty & Culture";
+const title = "Couture House Co. | Websites, Apps & Digital Experiences";
 const description =
-  "Immersive websites, apps, workflow automations and content for salons, stylists, hair care brands and ambitious businesses.";
+  "Distinctive websites, online stores, apps and automation for brands and organizations. Explore real projects and meet the team behind Couture House Co.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://couturehouse.co"),
@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     "Couture House Co",
   ],
   openGraph: {
+    siteName: "Couture House Co.",
     title,
     description,
     type: "website",
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
         url: "/og-v2.png",
         width: 1536,
         height: 1024,
-        alt: "Couture House Co. - Digital worlds for hair, beauty and culture.",
+        alt: "Couture House Co. — Website design, apps and creative content.",
       },
     ],
   },

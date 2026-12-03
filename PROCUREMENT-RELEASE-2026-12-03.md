@@ -19,3 +19,7 @@ Preview-fix validation: static production build, all 12 existing tests, TypeScri
 ## Owner-requested LinkedIn removal
 
 Removed Frederick’s LinkedIn link from the organization and agency team section. Source search found no other LinkedIn references in website application, public assets or scripts.
+
+## Link-preview copy
+
+Updated homepage and organization-page titles and descriptions to make shared links explain the studio’s services and invitation clearly. Titles and descriptions are synchronized across regular metadata, Open Graph and Twitter cards; added the studio site name to Open Graph metadata. Existing preview artwork is retained. No new credentials, claims or services added.
