@@ -15,3 +15,7 @@ Replaced the Magic Coils campaign artwork on /organizations/ with the existing h
 Replaced cover cropping and conflicting mobile ratios with a responsive 16:9 frame using contain sizing, preserving the complete screenshot at every breakpoint. No screenshots were retouched or fabricated. Existing case-study links and descriptive text remain intact.
 
 Preview-fix validation: static production build, all 12 existing tests, TypeScript and targeted ESLint pass. All three selected captures and their 11 responsive variants preserve their original proportions; generated HTML contains the correct assets. Browser access remains unavailable, so desktop/mobile visual confirmation is pending.
+
+## Owner-requested LinkedIn removal
+
+Removed Frederick’s LinkedIn link from the organization and agency team section. Source search found no other LinkedIn references in website application, public assets or scripts.
