@@ -12,12 +12,14 @@ export default function SiteFooter() {
         <a href="/work/">Work<ArrowUpRight aria-hidden="true" /></a>
         <a href="/services/">Services<ArrowUpRight aria-hidden="true" /></a>
         <a href="/booking-suite/">Booking Suite Demo<ArrowUpRight aria-hidden="true" /></a>
+        <a href="/organizations/">Organizations + agencies<ArrowUpRight aria-hidden="true" /></a>
+        <a href="/delivery/">Delivery practice<ArrowUpRight aria-hidden="true" /></a>
         <a href="/studio/">Studio<ArrowUpRight aria-hidden="true" /></a>
         <a href="/salon-website-audit/">Free website review<ArrowUpRight aria-hidden="true" /></a>
         <a href="/privacy/">Privacy<ArrowUpRight aria-hidden="true" /></a>
         <a href="/terms/">Terms<ArrowUpRight aria-hidden="true" /></a>
       </div>
-      <small>&copy; 2026 Couture House Co.</small>
+      <small>&copy; 2026 Couture House Co. · Operated by Real Advancement LLC</small>
     </footer>
   );
 }

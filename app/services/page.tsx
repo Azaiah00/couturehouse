@@ -87,6 +87,8 @@ export default function ServicesPage() {
         ))}
       </section>
 
+      <section className="partner-section section-pad"><span className="kicker">For organizations + agency partners</span><h2>A clear brief.<br/><em>A defined delivery team.</em></h2><p>Explore completed work, design and development roles, publishing workflows and scoped agency partnerships.</p><a href="/organizations/">Organization and agency services <ArrowUpRight aria-hidden="true" /></a></section>
+
       <section className="commerce-callout section-pad">
         <span className="kicker">Selling products too?</span>
         <h2>SHOPIFY FOR<br /><em>HAIR + BEAUTY.</em></h2>

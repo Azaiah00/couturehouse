@@ -3,6 +3,8 @@ const organization = {
   "@type": "Organization",
   "@id": "https://couturehouse.co/#organization",
   name: "Couture House Co.",
+  legalName: "Real Advancement LLC",
+  telephone: "+1-703-399-4394",
   url: "https://couturehouse.co/",
   logo: "https://couturehouse.co/brand/favicon-logo.png",
   email: "hello@couturehouse.co",
@@ -24,6 +26,8 @@ const website = {
   "@id": "https://couturehouse.co/#website",
   url: "https://couturehouse.co/",
   name: "Couture House Co.",
+  legalName: "Real Advancement LLC",
+  telephone: "+1-703-399-4394",
   publisher: { "@id": "https://couturehouse.co/#organization" },
   inLanguage: "en-US",
 };

@@ -58,7 +58,7 @@ export default function StudioPage() {
           <p>Strategy, technology and moving image shaped around the people, rituals and ambition behind the brand.</p>
           <a href="#point-of-view">Enter our point of view <ArrowDown className="link-icon" aria-hidden="true" /></a>
         </div>
-        <figure><Image src="/brand/studio-world-v1.webp" alt="Black woman creative director in the Couture House digital atelier" width={1600} height={900} sizes="(max-width: 760px) 100vw, 50vw" priority unoptimized /></figure>
+        <figure><Image src="/brand/studio-world-v1.webp" alt="Couture House editorial studio artwork" width={1600} height={900} sizes="(max-width: 760px) 100vw, 50vw" priority unoptimized /></figure>
       </section>
 
       <section className="studio-hero" id="point-of-view">
@@ -66,7 +66,7 @@ export default function StudioPage() {
         <div className="studio-orbit studio-orbit-large" aria-hidden="true"><i /></div>
         <div className="studio-orbit studio-orbit-small" aria-hidden="true"><i /></div>
         <div className="studio-meta">
-          <span>New York / Everywhere</span>
+          <span>Washington, DC / Remote collaboration</span>
           <span>Strategy / Design / Development / Motion</span>
         </div>
         <div className="studio-title-wrap">
@@ -106,6 +106,8 @@ export default function StudioPage() {
         </div>
       </section>
 
+      <section className="partner-section section-pad"><span className="kicker">The delivery team</span><h2>Fred leads design.<br/>Azaiah leads development.</h2><p>Frederick Sales Jr. and Azaiah Wood pair creative direction with implementation, technical QA and handoff. Couture House Co. is operated by Real Advancement LLC, registered in Virginia.</p><a href="/organizations/#team">Meet the team and business <ArrowUpRight aria-hidden="true" /></a></section>
+
       <section className="studio-principles section-pad">
         <header>
           <span className="kicker">How the work gets its feeling</span>
@@ -124,7 +126,7 @@ export default function StudioPage() {
 
       <section className="studio-collage section-pad">
         <div className="studio-editorial-break" aria-labelledby="studio-direction-title">
-          <figure><Image src="/brand/studio-culture-craft-v2.webp" alt="Black creative director shaping an immersive digital brand world" width={1600} height={900} sizes="(max-width: 760px) 100vw, 55vw" unoptimized /></figure>
+          <figure><Image src="/brand/studio-culture-craft-v2.webp" alt="Couture House creative direction artwork" width={1600} height={900} sizes="(max-width: 760px) 100vw, 55vw" unoptimized /></figure>
           <div className="studio-editorial-copy">
             <span className="kicker">Creative direction / Systems / Story</span>
             <h2 id="studio-direction-title">THE VISION<br />HAS AN <em>ENGINE.</em></h2>
