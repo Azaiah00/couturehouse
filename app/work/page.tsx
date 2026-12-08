@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "../components/StaticImage";
 import { ArrowUpRight } from "lucide-react";
+import ICBeautyPreview from "../ICBeautyPreview";
 import AllThingsLocsPreview from "../AllThingsLocsPreview";
 import ClickToPlayVideo from "../ClickToPlayVideo";
 import BeforeAfterSlider from "../BeforeAfterSlider";
@@ -10,22 +11,23 @@ import SiteNav from "../SiteNav";
 
 export const metadata: Metadata = {
   title: "Hair & Beauty Web Design Portfolio | Couture House Co.",
-  description: "Explore salon websites, hair-care commerce, booking journeys, campaigns and content created by Couture House Co.",
+  description: "Explore beauty websites, arts and culture, commerce, booking journeys and service-business work by Couture House Co.",
   alternates: { canonical: "/work/" },
   openGraph: {
     title: "Hair & Beauty Web Design Portfolio | Couture House Co.",
-    description: "Explore salon websites, hair-care commerce, booking journeys, campaigns and content created by Couture House Co.",
+    description: "Explore beauty websites, arts and culture, commerce, booking journeys and service-business work by Couture House Co.",
     url: "/work/",
     type: "website",
     images: [{ url: "/og-v2.png", width: 1536, height: 1024, alt: "Couture House hair and beauty digital portfolio" }],
   },
-  twitter: { card: "summary_large_image", title: "Hair & Beauty Web Design Portfolio | Couture House Co.", description: "Explore salon websites, hair-care commerce, booking journeys, campaigns and content created by Couture House Co.", images: ["/og-v2.png"] },
+  twitter: { card: "summary_large_image", title: "Hair & Beauty Web Design Portfolio | Couture House Co.", description: "Explore beauty websites, arts and culture, commerce, booking journeys and service-business work by Couture House Co.", images: ["/og-v2.png"] },
 };
 
 const work = [
   { number: "01", title: "Magic Coils", type: "Hair care / Commerce / Campaign", scope: "Strategy, website, e-commerce, content, motion", image: "/portfolio/magic-coils-updated.webp", url: "https://magiccoils.net/", position: "center top", previewAspect: "1905 / 848", width: 1905, height: 848 },
   { number: "02", title: "The Dreadlocks Salon", type: "Salon / Oakland", scope: "Strategy, UX/UI, development, booking journey", image: "/portfolio/dreadlocks-salon.png", url: "https://dreadlockssalon.com/", position: "center top", previewAspect: "1905 / 848", width: 1905, height: 848 },
   { number: "03", title: "Beverly's of Nashville", type: "Beverly’s / Teddy Chisom · Nashville", scope: "Creative direction, web design, development, local discovery", image: "/portfolio/beverlys-feature-2026.webp", url: "https://beverlysofnashville.com/", position: "center center", previewAspect: "1234 / 712", width: 1234, height: 712 },
+  { number: "04", title: "I.C. Beauty", type: "Hair wellness / Education", scope: "Website design, development and guided discovery", image: "/portfolio/ic-beauty-portrait.jpg", url: "https://www.icbeautyinyou.com/", position: "center", previewAspect: "16 / 9", width: 640, height: 857, status: "Live website / Content refinements in progress", note: "Explore the live hair-wellness website. Final content and imagery refinements are ongoing." },
   { number: "04", title: "All Things Locs", type: "Natural hair / Oakland", scope: "Brand experience, web design, development, service journey", image: "/portfolio/two-tit-experience.png", video: "/portfolio/all-things-locs-hero.mp4", url: "https://the2titexperience.com/", position: "center top", previewAspect: "16 / 9" },
   { number: "05", title: "Divine Textures", type: "Holistic hair care / Columbia", scope: "Web design and development", image: "/portfolio/divine-textures.png", url: "https://divine-textures.netlify.app/", position: "center 18%", previewAspect: "1905 / 848", width: 1905, height: 848 },
   { number: "06", title: "OG Barnes", type: "Wellness / Loc artistry", scope: "Web design and development", image: "/portfolio/og-barnes.png", url: "https://ogbarnes.netlify.app/", position: "center 15%", previewAspect: "1905 / 848", width: 1905, height: 848 },
@@ -33,6 +35,7 @@ const work = [
   { number: "08", title: "Sodiq Yusuff MMA", type: "Sports / Academy", scope: "Brand platform and website", image: "/portfolio/sodiq-yusuff.png", url: "https://sodiqyusuffmma.com/", position: "center 12%", previewAspect: "1905 / 848", width: 1905, height: 848 },
   { number: "09", title: "Majestic Contracting", type: "Design / Build / Renovate", scope: "Website and motion direction", image: "/portfolio/majestic-contracting-preview.png", url: "https://majesticdbr.com/", position: "center top", previewAspect: "1234 / 712", width: 1234, height: 712 },
   { number: "10", title: "Party Bus R Us", type: "Hospitality / DMV", scope: "Website and booking experience", image: "/portfolio/partybus-r-us.png", url: "https://www.partybusrus.com/", position: "center 9%", previewAspect: "1905 / 848", width: 1905, height: 848 },
+  { number: "12", title: "Emblazon Arts", type: "Arts / Curatorial practice", scope: "Website design, development and editorial structure", image: "/portfolio/emblazon-arts-preview.jpg", url: "https://emblazon-arts-studio.netlify.app/", position: "center", previewAspect: "1228 / 712", width: 1228, height: 712, status: "Nearly complete / Domain connection pending", note: "Preview the in-progress website on its temporary address. This is not a completed client launch." },
 ];
 
 const revivals = [
@@ -96,14 +99,14 @@ export default function WorkPage() {
       <section className="work-index section-pad" id="websites" data-track-exposure="portfolio_view" aria-labelledby="work-index-title">
         <header className="work-index-head"><span className="kicker">The complete gallery</span><h2 id="work-index-title">SELECTED<br /><em>WORLDS.</em></h2><p>Explore the websites first. Then go deeper into the campaign films, content and decisions behind them.</p></header>
         <div className="work-index-grid">
-          {work.map((project) => (
+          {work.map((project, index) => (
             <article className="work-index-card" key={project.title}>
               <a href={project.url} target="_blank" rel="noreferrer" data-track="portfolio_click" data-project={project.title}>
                 <div className="work-index-media" style={{ aspectRatio: project.previewAspect }}>
-                  {project.title === "All Things Locs" ? <AllThingsLocsPreview /> : <Image className="website-preview-image" src={project.image} alt={`${project.title} website preview`} width={project.width} height={project.height} sizes="(max-width: 760px) 100vw, 50vw" unoptimized style={{ objectPosition: project.position }} />}
-                  <span>View live <ArrowUpRight aria-hidden="true" /></span>
+                  {project.title === "I.C. Beauty" ? <ICBeautyPreview /> : project.title === "All Things Locs" ? <AllThingsLocsPreview /> : <Image className="website-preview-image" src={project.image} alt={`${project.title} website preview`} width={project.width} height={project.height} sizes="(max-width: 760px) 100vw, 50vw" unoptimized style={{ objectPosition: project.position }} />}
+                  <span>{project.title === "Emblazon Arts" ? "View preview" : "View live"} <ArrowUpRight aria-hidden="true" /></span>
                 </div>
-                <div className="work-index-info"><span>{project.number}</span><div><h3>{project.title}</h3><p>{project.type}</p><small>{project.scope}</small>{project.number === "03" && <p className="project-context">Earlier website shown. The live site now presents Teddy Chisom, The Hair Care King, at Beverly’s.</p>}</div></div>
+                <div className="work-index-info"><span>{String(index + 1).padStart(2, "0")}</span><div><h3>{project.title}</h3><p>{project.type}</p><small>{project.scope}</small>{"status" in project && <p className="project-status">{project.status}</p>}{"note" in project && <p className="project-context">{project.note}</p>}{project.title === "Beverly's of Nashville" && <p className="project-context">Earlier website shown. The live site now presents Teddy Chisom, The Hair Care King, at Beverly’s.</p>}</div></div>
               </a>
             </article>
           ))}

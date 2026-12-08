@@ -3876,3 +3876,14 @@ section[id] { scroll-margin-top: 6rem; }
   .start-hero { min-height: auto; gap: 2rem; padding-bottom: 3rem; }
   .start-hero h1 { margin: 1rem 0; }
 }
+
+/* Recent portfolio entries preserve project status and real asset proportions. */
+.project-status{font-weight:700;line-height:1.5;overflow-wrap:anywhere}
+.work-index-info .project-status{margin-top:12px;font-size:.75rem;color:var(--ink)}
+.ic-beauty-preview{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);height:100%;width:100%;overflow:hidden;background:#f6f0e7;color:#342a25;text-align:left}
+.ic-beauty-preview>div{min-width:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(10px,2.5vw,28px)}
+.ic-beauty-preview span{font-size:clamp(.5rem,.8vw,.7rem);line-height:1.4;letter-spacing:.06em;text-transform:uppercase}
+.ic-beauty-preview strong{display:block;margin-top:12px;font-size:clamp(.85rem,2.2vw,2rem);line-height:1.18;font-weight:500}
+.work-index-media .ic-beauty-preview>img,.partner-project-preview .ic-beauty-preview>img{position:static;inset:auto;display:block;width:100%;height:100%;object-fit:cover;object-position:center top;transform:none;padding:0}
+.partner-projects-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){.partner-projects-pair{grid-template-columns:minmax(0,1fr)}.ic-beauty-preview strong{font-size:clamp(.85rem,4.5vw,1.8rem)}}

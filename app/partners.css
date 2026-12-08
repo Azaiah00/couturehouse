@@ -3,3 +3,10 @@
 @media(max-width:760px){.partner-projects,.partner-split{grid-template-columns:minmax(0,1fr)}.partner-hero h1{font-size:clamp(2.7rem,12vw,5rem)}.partner-facts{display:grid;gap:10px}.partner-hero .partner-actions{align-items:stretch;flex-direction:column}.partner-hero .partner-primary{justify-content:center}.partner-section h2{font-size:clamp(2rem,9vw,3.8rem)}}
 
 @media(min-width:901px) and (max-width:1120px){.nav-links{gap:14px}.nav-links a{font-size:12px}.wordmark-copy{display:none}}
+
+/* Two current projects complement the completed three-column proof gallery. */
+.partner-projects.partner-projects-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.partner-projects .partner-project-preview .ic-beauty-preview>img{position:static;inset:auto;object-fit:cover;object-position:center top}
+@media(max-width:760px){.partner-projects.partner-projects-pair{grid-template-columns:minmax(0,1fr)}}
+.partner-page .kicker{color:#4a5044}
+.partner-page .partner-hero .kicker,.partner-page .partner-dark .kicker,.partner-page .page-cta .kicker{color:#d2d8c8}
