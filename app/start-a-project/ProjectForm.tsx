@@ -7,6 +7,7 @@ import { trackEvent } from "../analytics-events";
 const serviceOptions = ["Websites", "Apps", "Workflows + Automation", "Content + Music"];
 
 export default function ProjectForm() {
+  const [inquiryType, setInquiryType] = useState("");
   const [selectedServices, setSelectedServices] = useState<string[]>([]);
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
   const started = useRef(false);
@@ -14,7 +15,10 @@ export default function ProjectForm() {
   useEffect(() => {
     trackEvent("project_inquiry_view", { form_name: "project-inquiry" });
     const timer = window.setTimeout(() => {
-      const requested = new URLSearchParams(window.location.search).get("service");
+      const params = new URLSearchParams(window.location.search);
+      const requestedType = params.get("inquiry");
+      if (["organization", "agency"].includes(requestedType ?? "")) setInquiryType(requestedType!);
+      const requested = params.get("service");
       const requestedService = requested?.toLowerCase();
       const match = serviceOptions.find((service) => {
         const normalized = service.toLowerCase();
@@ -62,6 +66,7 @@ export default function ProjectForm() {
       trackEvent("generate_lead", { form_name: "project-inquiry" });
       formElement.reset();
       setSelectedServices([]);
+      setInquiryType("");
     } catch {
       trackEvent("project_inquiry_error", { form_name: "project-inquiry" });
       setStatus("error");
@@ -77,9 +82,18 @@ export default function ProjectForm() {
       <div className="project-form-grid">
         <label><span>Your name *</span><input name="name" required minLength={2} maxLength={100} autoComplete="name" placeholder="Name" /></label>
         <label><span>Email *</span><input name="email" type="email" required maxLength={254} autoComplete="email" placeholder="you@business.com" /></label>
-        <label><span>Business / brand *</span><input name="business" required minLength={2} maxLength={140} autoComplete="organization" placeholder="Business name" /></label>
+        <label><span>Business / organization *</span><input name="business" required minLength={2} maxLength={140} autoComplete="organization" placeholder="Business or organization name" /></label>
         <label><span>Current website</span><input name="website" type="url" inputMode="url" maxLength={500} placeholder="https://" /></label>
       </div>
+
+      <div className="project-form-grid project-form-context">
+        <label><span>Who is the project for?</span><select name="inquiry_type" value={inquiryType} onChange={(event) => setInquiryType(event.target.value)}><option value="">Choose if useful</option><option value="beauty">Salon / Beauty business</option><option value="organization">Organization / Nonprofit</option><option value="agency">Agency / Subcontract brief</option><option value="other">Another kind of business</option></select></label>
+        <label><span>Current or preferred platform</span><input name="platform" maxLength={160} placeholder="WordPress, Shopify, custom or undecided" /></label>
+      </div>
+      {(inquiryType === "organization" || inquiryType === "agency") && <div className="project-form-grid project-form-context">
+        <label><span>Proposal deadline, if applicable</span><input name="rfp_deadline" type="date" /></label>
+        <label><span>Public brief or RFP link</span><input name="rfp_url" type="url" inputMode="url" maxLength={1000} placeholder="https://" aria-describedby="brief-link-note" /><small id="brief-link-note">Share a public link only. Email us to arrange access to confidential materials.</small></label>
+      </div>}
 
       <fieldset className="project-form-services">
         <legend>What are we creating?</legend>
@@ -93,7 +107,7 @@ export default function ProjectForm() {
         <label><span>Ideal timing *</span><select name="timeline" required defaultValue=""><option value="" disabled>Select timing</option><option>As soon as possible</option><option>Within 1–2 months</option><option>Within 3–6 months</option><option>Later this year</option><option>Still exploring</option></select></label>
       </div>
 
-      <label className="project-form-details"><span>Tell us about the vision *</span><textarea name="details" required minLength={20} maxLength={5000} rows={7} placeholder="What are you building, what needs to change and what should people feel or do?" /></label>
+      <label className="project-form-details"><span>Tell us about the project *</span><textarea name="details" required minLength={20} maxLength={5000} rows={7} placeholder="What are you building, what needs to change and what should people feel or do?" /></label>
 
       <label className="project-form-consent">
         <input name="privacy-consent" type="checkbox" required />

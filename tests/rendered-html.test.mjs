@@ -148,6 +148,8 @@ test("captures project inquiries with Netlify Forms and spam protection", async 
   assert.match(detector, /name="form-name" value="project-inquiry"/);
   assert.match(detector, /name="bot-field"/);
   assert.match(detector, /name="privacy-consent"/);
+  const submitted = [...form.matchAll(/\bname="([a-z][a-z_-]*)"/g)].map((match) => match[1]).filter((name) => name !== "project-inquiry");
+  for (const name of submitted) assert.ok(detector.includes(`name="${name}"`), `Netlify discovery includes ${name}`);
 });
 
 test("keeps mobile media previews complete and discoverable", async () => {

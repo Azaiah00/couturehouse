@@ -3887,3 +3887,14 @@ section[id] { scroll-margin-top: 6rem; }
 .work-index-media .ic-beauty-preview>img,.partner-project-preview .ic-beauty-preview>img{position:static;inset:auto;display:block;width:100%;height:100%;object-fit:cover;object-position:center top;transform:none;padding:0}
 .partner-projects-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:760px){.partner-projects-pair{grid-template-columns:minmax(0,1fr)}.ic-beauty-preview strong{font-size:clamp(.85rem,4.5vw,1.8rem)}}
+
+/* Optional organization/agency context preserves the short beauty inquiry. */
+.project-form-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.project-form-grid-single { grid-template-columns: minmax(0,1fr); }
+.project-form-grid > label { min-width: 0; }
+.project-form-context { margin-top: 2rem; }
+.project-form input, .project-form select, .project-form textarea { min-width: 0; min-height: 44px; }
+.project-form small { display: block; margin-top: .6rem; font-size: .78rem; line-height: 1.5; }
+.project-form :is(input,select,textarea,button):focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.case-study-implementation { margin: 1.5rem 0 0; font-size: .95rem; line-height: 1.65; }
+@media (max-width:760px) { .project-form-grid { grid-template-columns: minmax(0,1fr); } }

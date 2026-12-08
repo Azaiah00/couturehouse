@@ -4,17 +4,17 @@ import SiteNav from "../SiteNav";
 import ProjectForm from "./ProjectForm";
 
 export const metadata: Metadata = {
-  title: "Start a Salon Website or Digital Project | Couture House Co.",
-  description: "Tell Couture House Co. about your salon website, booking journey, commerce, automation or content project.",
+  title: "Start a Website or Agency Project | Couture House Co.",
+  description: "Share your salon, beauty, organization or agency website brief with Couture House Co. Include your platform and proposal deadline when relevant.",
   alternates: { canonical: "/start-a-project/" },
   openGraph: {
-    title: "Start a Salon Website or Digital Project | Couture House Co.",
-    description: "Tell Couture House Co. about your salon website, booking journey, commerce, automation or content project.",
+    title: "Start a Website or Agency Project | Couture House Co.",
+    description: "Share your salon, beauty, organization or agency website brief with Couture House Co. Include your platform and proposal deadline when relevant.",
     url: "/start-a-project/",
     type: "website",
     images: [{ url: "/og-v2.png", width: 1536, height: 1024, alt: "Start a project with Couture House Co." }],
   },
-  twitter: { card: "summary_large_image", title: "Start a Salon Website or Digital Project | Couture House Co.", description: "Tell Couture House Co. about your salon website, booking journey, commerce, automation or content project.", images: ["/og-v2.png"] },
+  twitter: { card: "summary_large_image", title: "Start a Website or Agency Project | Couture House Co.", description: "Share your salon, beauty, organization or agency website brief with Couture House Co. Include your platform and proposal deadline when relevant.", images: ["/og-v2.png"] },
 };
 
 export default function StartProjectPage() {

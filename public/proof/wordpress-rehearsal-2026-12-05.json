@@ -1,0 +1,73 @@
+{
+  "title": "Synthetic WordPress engineering rehearsal",
+  "recorded_at": "2026-12-05T06:24:59.708Z",
+  "environment": "Local WordPress Playground / SQLite / synthetic records",
+  "scope": "Twenty synthetic resource records; local engineering checks, not a client engagement.",
+  "checks": [
+    {
+      "name": "WordPress/PHP environment and real resource type",
+      "status": "pass"
+    },
+    {
+      "name": "Initial 20-record migration reconciliation",
+      "status": "pass"
+    },
+    {
+      "name": "Repeated import is idempotent",
+      "status": "pass"
+    },
+    {
+      "name": "One changed source updates one existing record",
+      "status": "pass"
+    },
+    {
+      "name": "Duplicate source IDs reject the entire batch before writes",
+      "status": "pass"
+    },
+    {
+      "name": "Unsafe external redirect paths are rejected",
+      "status": "pass"
+    },
+    {
+      "name": "Resource export and repeat import roundtrip",
+      "status": "pass"
+    },
+    {
+      "name": "Anonymous staff and migration access is blocked",
+      "status": "pass"
+    },
+    {
+      "name": "Anonymous search excludes the four imported drafts",
+      "status": "pass"
+    },
+    {
+      "name": "Topic filter, pagination and legacy redirect",
+      "status": "pass"
+    },
+    {
+      "name": "Authenticated contributor saves a draft invisible to public search",
+      "status": "pass"
+    },
+    {
+      "name": "Draft preview requires the correct editing permission",
+      "status": "pass"
+    },
+    {
+      "name": "Forged publish and missing nonce are denied",
+      "status": "pass"
+    },
+    {
+      "name": "Authenticated editor publishes the contributor draft",
+      "status": "pass"
+    },
+    {
+      "name": "A staff modification causes an import conflict rather than silent overwrite",
+      "status": "pass"
+    }
+  ],
+  "limitations": [
+    "Not a completed nonprofit client migration.",
+    "No full-text PDF search, OCR, production hosting/security or complete WCAG conformance claim.",
+    "Browser, device and assistive-technology testing are separate acceptance activities."
+  ]
+}
