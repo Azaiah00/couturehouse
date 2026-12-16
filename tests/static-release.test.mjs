@@ -56,3 +56,22 @@ test("every page shares its own canonical URL and consistent social copy", async
     assert.equal(meta(html, "twitter:description"), meta(html, "og:description"), path);
   }
 });
+
+test("Magic Coils stays in the portfolio with a local design instead of an external destination", async () => {
+  const routes = JSON.parse(await readFile(new URL("../scripts/routes.json", import.meta.url), "utf8"));
+  for (const { path } of routes) {
+    const html = await read(path.slice(1) + "index.html");
+    assert.doesNotMatch(html, /magiccoils\.net/i, path);
+    if (["/", "/work/", "/organizations/"].includes(path)) {
+      const links = [...html.matchAll(/<a\b[^>]*href="\/case-studies\/magic-coils\/"[^>]*>/g)];
+      assert.ok(links.length > 0, path);
+      for (const [tag] of links) assert.doesNotMatch(tag, /target="_blank"/, path);
+    }
+  }
+  const page = await read("case-studies/magic-coils/index.html");
+  assert.match(page, /href="#storefront-design"/);
+  assert.match(page, /id="storefront-design"/);
+  assert.match(page, /magic-coils-updated/);
+  assert.doesNotMatch(page, /view live website|open the live website|use the live site/i);
+  assert.match(await read("case-studies/majestic-contracting/index.html"), /View live website/);
+});

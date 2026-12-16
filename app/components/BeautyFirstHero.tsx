@@ -47,7 +47,7 @@ export default function BeautyFirstHero() {
           <a className="beauty-first-website" href="/case-studies/magic-coils/">
             <span className="beauty-first-browser">
               <span className="beauty-first-browser-dots" aria-hidden="true"><i /><i /><i /></span>
-              <span>magiccoils.net</span>
+              <span>Magic Coils / Storefront</span>
             </span>
             <Image
               src="/portfolio/magic-coils-updated.webp"

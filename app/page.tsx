@@ -184,8 +184,8 @@ export default function Home() {
             <li>E-commerce experience</li>
             <li>Campaign content + motion</li>
           </ul>
-          <a href="https://magiccoils.net/" target="_blank" rel="noreferrer">
-            Experience Magic Coils <ArrowUpRight className="link-icon" aria-hidden="true" />
+          <a href="/case-studies/magic-coils/">
+            Read the case study <ArrowUpRight className="link-icon" aria-hidden="true" />
           </a>
         </div>
         <div className="case-gallery case-gallery-reels" data-reveal>
@@ -197,10 +197,10 @@ export default function Home() {
             <ClickToPlayVideo src="/work/magic-coils/featured-reel-02.mp4" poster="/work/magic-coils/reel-poster-02-v2.webp" ariaLabel="Magic Coils salon finish reel" />
             <figcaption>Salon finish / Hair in motion</figcaption>
           </figure>
-          <a className="work-page-lead-site" href="https://magiccoils.net/" target="_blank" rel="noreferrer" aria-label="Visit the website: Magic Coils">
-            <div className="browser-bar" aria-hidden="true"><i /><i /><i /><span>magiccoils.net</span></div>
+          <a className="work-page-lead-site" href="/case-studies/magic-coils/" aria-label="View case study for Magic Coils">
+            <div className="browser-bar" aria-hidden="true"><i /><i /><i /><span>Magic Coils / Storefront</span></div>
             <Image src="/portfolio/magic-coils-updated.webp" alt="Updated Magic Coils website homepage featuring the Crowned in Magic product routine experience" width={1905} height={848} sizes="(max-width: 760px) 100vw, 58vw" unoptimized />
-            <span className="work-page-lead-site-label">Visit the website <ArrowUpRight aria-hidden="true" /></span>
+            <span className="work-page-lead-site-label">View case study <ArrowUpRight aria-hidden="true" /></span>
           </a>
         </div>
       </section>

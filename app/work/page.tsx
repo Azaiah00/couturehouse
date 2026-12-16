@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 };
 
 const work = [
-  { number: "01", title: "Magic Coils", type: "Hair care / Commerce / Campaign", scope: "Strategy, website, e-commerce, content, motion", image: "/portfolio/magic-coils-updated.webp", url: "https://magiccoils.net/", position: "center top", previewAspect: "1905 / 848", width: 1905, height: 848 },
+  { number: "01", title: "Magic Coils", type: "Hair care / Commerce / Campaign", scope: "Strategy, website, e-commerce, content, motion", image: "/portfolio/magic-coils-updated.webp", url: "/case-studies/magic-coils/", position: "center top", previewAspect: "1905 / 848", width: 1905, height: 848 },
   { number: "02", title: "The Dreadlocks Salon", type: "Salon / Oakland", scope: "Strategy, UX/UI, development, booking journey", image: "/portfolio/dreadlocks-salon.png", url: "https://dreadlockssalon.com/", position: "center top", previewAspect: "1905 / 848", width: 1905, height: 848 },
   { number: "03", title: "Beverly's of Nashville", type: "Beverly’s / Teddy Chisom · Nashville", scope: "Creative direction, web design, development, local discovery", image: "/portfolio/beverlys-feature-2026.webp", url: "https://beverlysofnashville.com/", position: "center center", previewAspect: "1234 / 712", width: 1234, height: 712 },
   { number: "04", title: "I.C. Beauty", type: "Hair wellness / Education", scope: "Website design, development and guided discovery", image: "/portfolio/ic-beauty-portrait.jpg", url: "https://www.icbeautyinyou.com/", position: "center", previewAspect: "16 / 9", width: 640, height: 857, status: "Live website / Content refinements in progress", note: "Explore the live hair-wellness website. Final content and imagery refinements are ongoing." },
@@ -101,10 +101,10 @@ export default function WorkPage() {
         <div className="work-index-grid">
           {work.map((project, index) => (
             <article className="work-index-card" key={project.title}>
-              <a href={project.url} target="_blank" rel="noreferrer" data-track="portfolio_click" data-project={project.title}>
+              <a href={project.url} {...(project.url.startsWith("/") ? {} : { target: "_blank", rel: "noreferrer" })} data-track="portfolio_click" data-project={project.title}>
                 <div className="work-index-media" style={{ aspectRatio: project.previewAspect }}>
                   {project.title === "I.C. Beauty" ? <ICBeautyPreview /> : project.title === "All Things Locs" ? <AllThingsLocsPreview /> : <Image className="website-preview-image" src={project.image} alt={`${project.title} website preview`} width={project.width} height={project.height} sizes="(max-width: 760px) 100vw, 50vw" unoptimized style={{ objectPosition: project.position }} />}
-                  <span>{project.title === "Emblazon Arts" ? "View preview" : "View live"} <ArrowUpRight aria-hidden="true" /></span>
+                  <span>{project.url.startsWith("/") ? "View case study" : project.title === "Emblazon Arts" ? "View preview" : "View live"} <ArrowUpRight aria-hidden="true" /></span>
                 </div>
                 <div className="work-index-info"><span>{String(index + 1).padStart(2, "0")}</span><div><h3>{project.title}</h3><p>{project.type}</p><small>{project.scope}</small>{"status" in project && <p className="project-status">{project.status}</p>}{"note" in project && <p className="project-context">{project.note}</p>}{project.title === "Beverly's of Nashville" && <p className="project-context">Earlier website shown. The live site now presents Teddy Chisom, The Hair Care King, at Beverly’s.</p>}</div></div>
               </a>
@@ -118,17 +118,16 @@ export default function WorkPage() {
           <span>01 / Featured world</span>
           <h2 id="work-magic-title">Magic Coils</h2>
           <p>A luxury hair-care world designed across commerce, education, product storytelling and moving image.</p>
-          <a href="https://magiccoils.net/" target="_blank" rel="noreferrer">Experience the website <ArrowUpRight className="link-icon" aria-hidden="true" /></a>
           <a href="/case-studies/magic-coils/">Read the case study <ArrowUpRight className="link-icon" aria-hidden="true" /></a>
         </div>
         <div className="work-page-lead-media">
           <ClickToPlayVideo src="/work/magic-coils/featured-reel-01.mp4" poster="/work/magic-coils/reel-poster-01-v2.webp" ariaLabel="Magic Coils luxury campaign reel" />
           <ClickToPlayVideo src="/work/magic-coils/featured-reel-02.mp4" poster="/work/magic-coils/reel-poster-02-v2.webp" ariaLabel="Magic Coils product storytelling reel" />
         </div>
-        <a className="work-page-lead-site" href="https://magiccoils.net/" target="_blank" rel="noreferrer" aria-label="Updated website / August 2026: Magic Coils">
-          <div className="browser-bar" aria-hidden="true"><i /><i /><i /><span>magiccoils.net</span></div>
+        <a className="work-page-lead-site" href="/case-studies/magic-coils/" aria-label="View case study for Magic Coils">
+          <div className="browser-bar" aria-hidden="true"><i /><i /><i /><span>Magic Coils / Storefront</span></div>
           <Image src="/portfolio/magic-coils-updated.webp" alt="Updated Magic Coils website homepage featuring the Crowned in Magic product routine experience" width={1905} height={848} sizes="(max-width: 760px) 100vw, 90vw" unoptimized />
-          <span className="work-page-lead-site-label">Updated website / August 2026 <ArrowUpRight aria-hidden="true" /></span>
+          <span className="work-page-lead-site-label">View case study <ArrowUpRight aria-hidden="true" /></span>
         </a>
       </section>
 

@@ -2691,6 +2691,7 @@ footer small { grid-column: 1 / -1; align-self: end; color: rgba(255,255,255,.65
 .work-page-lead-copy > span { font-size: .63rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
 .work-page-lead-copy h2 { margin: 2.2rem 0 1.5rem; font-size: clamp(3.5rem, 6vw, 6.5rem); letter-spacing: -.07em; line-height: .9; }
 .work-page-lead-copy p { max-width: 30rem; margin: 0 0 2rem; line-height: 1.6; }
+.work-page-lead-copy a { min-height: 44px; align-items: center; }
 .work-page-lead-copy a,
 .studio-practice-link { padding-bottom: .6rem; display: inline-flex; gap: 1.2rem; border-bottom: 1px solid currentColor; font-size: .65rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .work-page-lead-media { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
@@ -3413,8 +3414,9 @@ footer small { grid-column: 1 / -1; align-self: end; color: rgba(255,255,255,.65
 .case-study-hero > .kicker { color: var(--acid); }
 .case-study-hero h1 { max-width: 78rem; margin: 2rem 0; font-size: clamp(4.2rem,10vw,10rem); font-weight: 800; letter-spacing: -.075em; line-height: .82; }
 .case-study-hero p { max-width: 48rem; margin: 0; color: rgba(255,255,255,.68); font-size: clamp(1.05rem,1.8vw,1.4rem); line-height: 1.6; }
-.case-study-hero a { width: max-content; margin-top: 2.5rem; padding-bottom: .6rem; display: inline-flex; align-items: center; gap: 1rem; border-bottom: 1px solid currentColor; color: var(--acid); font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.case-study-hero a { min-height: 44px; max-width: 100%; width: max-content; margin-top: 2.5rem; padding-bottom: .6rem; display: inline-flex; align-items: center; gap: 1rem; border-bottom: 1px solid currentColor; color: var(--acid); font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
 .case-study-hero a svg { width: 1rem; }
+#storefront-design { scroll-margin-top: 6rem; padding-block: clamp(2.5rem, 5vw, 4.5rem); }
 .case-study-cover { margin: 0; background: var(--paper); }
 .case-study-cover img { width: 100%; height: auto; display: block; border-radius: clamp(.8rem,2vw,2rem); }
 .case-study-story { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem,8vw,10rem); color: var(--ink); background: var(--paper); }
