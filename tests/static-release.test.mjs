@@ -75,3 +75,16 @@ test("Magic Coils stays in the portfolio with a local design instead of an exter
   assert.doesNotMatch(page, /view live website|open the live website|use the live site/i);
   assert.match(await read("case-studies/majestic-contracting/index.html"), /View live website/);
 });
+
+test("arts case study has a live destination and both portfolio paths stay current",async()=>{
+  for(const slug of ["work","organizations"]){
+    const page=await read(slug+"/index.html");
+    assert.ok(page.includes('href="/case-studies/emblazon-arts/"'));
+    assert.doesNotMatch(page,/emblazon-arts-studio|domain connection pending/i);
+    assert.match(page,/The2TiteXperience/);
+    assert.ok(page.includes('href="https://www.icbeautyinyou.com/"'));
+  }
+  const page=await read("case-studies/emblazon-arts/index.html");
+  assert.ok(page.includes('href="https://www.emblazonarts.com/"'));
+  assert.match(page,/24 redirects/);
+});

@@ -3410,7 +3410,7 @@ footer small { grid-column: 1 / -1; align-self: end; color: rgba(255,255,255,.65
 }
 
 .case-study-page { color: var(--paper-bright); background: var(--ink); }
-.case-study-hero { min-height: 88svh; padding-top: clamp(10rem,16vw,15rem); display: flex; flex-direction: column; justify-content: flex-end; }
+.case-study-hero { padding-top: clamp(8rem,11vw,11rem); display: flex; flex-direction: column; justify-content: flex-end; }
 .case-study-hero > .kicker { color: var(--acid); }
 .case-study-hero h1 { max-width: 78rem; margin: 2rem 0; font-size: clamp(4.2rem,10vw,10rem); font-weight: 800; letter-spacing: -.075em; line-height: .82; }
 .case-study-hero p { max-width: 48rem; margin: 0; color: rgba(255,255,255,.68); font-size: clamp(1.05rem,1.8vw,1.4rem); line-height: 1.6; }
