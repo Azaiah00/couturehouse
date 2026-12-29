@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowUpRight, Check, Plus } from "lucide-react";
 import { trackEvent } from "../analytics-events";
 
-const serviceOptions = ["Websites", "Apps", "Workflows + Automation", "Content + Music"];
+const serviceOptions = ["Websites", "Apps", "Workflows + Automation", "Content + Music", "Video editing + motion", "Brand + campaign design"];
 
 export default function ProjectForm() {
   const [inquiryType, setInquiryType] = useState("");
@@ -23,6 +23,8 @@ export default function ProjectForm() {
       const match = serviceOptions.find((service) => {
         const normalized = service.toLowerCase();
         return normalized === requestedService ||
+          (requestedService === "video" && normalized === "video editing + motion") ||
+          (requestedService === "creative" && normalized === "brand + campaign design") ||
           (requestedService === "content" && normalized === "content + music") ||
           (["workflows", "booking-suite"].includes(requestedService ?? "") && normalized === "workflows + automation");
       });

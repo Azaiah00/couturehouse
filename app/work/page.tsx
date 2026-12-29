@@ -2,40 +2,41 @@ import type { Metadata } from "next";
 import Image from "../components/StaticImage";
 import { ArrowUpRight } from "lucide-react";
 import ICBeautyPreview from "../ICBeautyPreview";
-import AllThingsLocsPreview from "../AllThingsLocsPreview";
 import ClickToPlayVideo from "../ClickToPlayVideo";
 import BeforeAfterSlider from "../BeforeAfterSlider";
 import PageSoundtrack from "../PageSoundtrack";
 import SiteFooter from "../SiteFooter";
+import WorkPicker from "./WorkPicker";
 import SiteNav from "../SiteNav";
 
 export const metadata: Metadata = {
-  title: "Hair & Beauty Web Design Portfolio | Couture House Co.",
-  description: "Explore beauty websites, arts and culture, commerce, booking journeys and service-business work by Couture House Co.",
+  title: "Beauty, Web Design & Creative Portfolio | Couture House Co.",
+  description: "Explore salon booking, real estate tools, sports media, arts archives and commerce. See our websites, films and interactive demos.",
   alternates: { canonical: "/work/" },
   openGraph: {
-    title: "Hair & Beauty Web Design Portfolio | Couture House Co.",
-    description: "Explore beauty websites, arts and culture, commerce, booking journeys and service-business work by Couture House Co.",
+    title: "Beauty, Web Design & Creative Portfolio | Couture House Co.",
+    description: "Explore salon booking, real estate tools, sports media, arts archives and commerce. See our websites, films and interactive demos.",
     url: "/work/",
     type: "website",
     images: [{ url: "/og-v2.png", width: 1536, height: 1024, alt: "Couture House hair and beauty digital portfolio" }],
   },
-  twitter: { card: "summary_large_image", title: "Hair & Beauty Web Design Portfolio | Couture House Co.", description: "Explore beauty websites, arts and culture, commerce, booking journeys and service-business work by Couture House Co.", images: ["/og-v2.png"] },
+  twitter: { card: "summary_large_image", title: "Beauty, Web Design & Creative Portfolio | Couture House Co.", description: "Explore salon booking, real estate tools, sports media, arts archives and commerce. See our websites, films and interactive demos.", images: ["/og-v2.png"] },
 };
 
 const work = [
-  { number: "01", title: "Magic Coils", type: "Hair care / Commerce / Campaign", scope: "Strategy, website, e-commerce, content, motion", image: "/portfolio/magic-coils-updated.webp", url: "/case-studies/magic-coils/", position: "center top", previewAspect: "1905 / 848", width: 1905, height: 848 },
-  { number: "02", title: "The Dreadlocks Salon", type: "Salon / Oakland", scope: "Strategy, UX/UI, development, booking journey", image: "/portfolio/dreadlocks-salon.png", url: "https://dreadlockssalon.com/", position: "center top", previewAspect: "1905 / 848", width: 1905, height: 848 },
-  { number: "03", title: "Beverly's of Nashville", type: "Beverly’s / Teddy Chisom · Nashville", scope: "Creative direction, web design, development, local discovery", image: "/portfolio/beverlys-feature-2026.webp", url: "https://beverlysofnashville.com/", position: "center center", previewAspect: "1234 / 712", width: 1234, height: 712 },
-  { number: "04", title: "I.C. Beauty", type: "Hair wellness / Education", scope: "Website design, development and guided discovery", image: "/portfolio/ic-beauty-portrait.jpg", url: "https://www.icbeautyinyou.com/", position: "center", previewAspect: "16 / 9", width: 640, height: 857, status: "Live website / Content refinements in progress", note: "Explore the live hair-wellness website. Final content and imagery refinements are ongoing." },
-  { number: "04", title: "All Things Locs", type: "The2TiteXperience / Natural hair", scope: "Brand experience, web design, development, service journey", image: "/portfolio/two-tit-experience.png", video: "/portfolio/all-things-locs-hero.mp4", url: "https://the2titexperience.com/", position: "center top", previewAspect: "16 / 9" },
-  { number: "05", title: "Divine Textures", type: "Holistic hair care / Columbia", scope: "Web design and development", image: "/portfolio/divine-textures.png", url: "https://divine-textures.netlify.app/", position: "center 18%", previewAspect: "1905 / 848", width: 1905, height: 848 },
-  { number: "06", title: "OG Barnes", type: "Wellness / Loc artistry", scope: "Web design and development", image: "/portfolio/og-barnes.png", url: "https://ogbarnes.netlify.app/", position: "center 15%", previewAspect: "1905 / 848", width: 1905, height: 848 },
-  { number: "07", title: "Sacrificial Conversations", type: "Faith / Editorial commerce", scope: "E-commerce and campaign world", image: "/portfolio/sacrificial-conversations-2026.png", url: "https://sacrificialconversations.shop/", position: "center top", previewAspect: "1905 / 848", width: 1905, height: 848 },
-  { number: "08", title: "Sodiq Yusuff MMA", type: "Sports / Academy", scope: "Brand platform and website", image: "/portfolio/sodiq-yusuff.png", url: "https://sodiqyusuffmma.com/", position: "center 12%", previewAspect: "1905 / 848", width: 1905, height: 848 },
-  { number: "09", title: "Majestic Contracting", type: "Design / Build / Renovate", scope: "Website and motion direction", image: "/portfolio/majestic-contracting-preview.png", url: "https://majesticdbr.com/", position: "center top", previewAspect: "1234 / 712", width: 1234, height: 712 },
-  { number: "10", title: "Party Bus R Us", type: "Hospitality / DMV", scope: "Website and booking experience", image: "/portfolio/partybus-r-us.png", url: "https://www.partybusrus.com/", position: "center 9%", previewAspect: "1905 / 848", width: 1905, height: 848 },
-  { number: "12", title: "Emblazon Arts", type: "Arts / Curatorial practice", scope: "Website design, development and editorial structure", image: "/portfolio/emblazon-arts-preview.jpg", url: "/case-studies/emblazon-arts/", position: "center", previewAspect: "1228 / 712", width: 1228, height: 712, status: "Live website / Arts and culture", note: "Explore the exhibition archive, public programs and launch checks." },
+  { title: "Luxury Tresses", type: "Loc artistry + color / Greensboro", scope: "Salon website, service gallery and appointment booking", image: "/portfolio/luxury-tresses-dec26.webp", url: "https://luxury-tresses.com/", position: "center top", previewAspect: "8 / 5", width: 1440, height: 900 },
+  { title: "DMV Home Decisions", type: "Real estate / Interactive tools", scope: "Neighborhood map, buyer and seller guides, inquiry forms", image: "/portfolio/dmv-home-decisions-dec26.webp", url: "https://dmvhomedecisions.com/", position: "center top", previewAspect: "8 / 5", width: 1440, height: 900 },
+  { title: "The2TiteXperience", type: "All Things Locs / Oakland", scope: "Stylist portfolios, service education and individual booking links", image: "/portfolio/the2titexperience-dec26.webp", url: "https://the2titexperience.com/", position: "center top", previewAspect: "8 / 5", width: 1440, height: 900 },
+  { title: "Washington WizKids", type: "Sports media / Podcast", scope: "Newsroom, team statistics and podcast discovery", image: "/portfolio/washington-wizkids-dec26.webp", url: "https://washingtonwizkids.com/", position: "center top", previewAspect: "8 / 5", width: 1440, height: 900 },
+  { title: "Emblazon Arts", type: "Arts / Curatorial practice", scope: "Website design, development and editorial structure", image: "/portfolio/emblazon-arts-preview.jpg", url: "/case-studies/emblazon-arts/", position: "center", previewAspect: "1228 / 712", width: 1228, height: 712, status: "Live website / Arts and culture", note: "Explore the exhibition archive, public programs and launch checks." },
+  { title: "I.C. Beauty", type: "Hair wellness / Education", scope: "Website design, development and guided discovery", image: "/portfolio/ic-beauty-portrait.jpg", url: "https://www.icbeautyinyou.com/", position: "center", previewAspect: "16 / 9", width: 640, height: 857, status: "Live website / Content refinements in progress", note: "Explore the live hair-wellness website. Final content and imagery refinements are ongoing." },
+  { title: "Sacrificial Conversations", type: "Faith / Editorial commerce", scope: "E-commerce and campaign world", image: "/portfolio/sacrificial-conversations-2026.png", url: "https://sacrificialconversations.shop/", position: "center top", previewAspect: "1905 / 848", width: 1905, height: 848 },
+  { title: "Beverly's of Nashville", type: "Beverly’s / Teddy Chisom · Nashville", scope: "Creative direction, web design, development, local discovery", image: "/portfolio/beverlys-feature-2026.webp", url: "https://beverlysofnashville.com/", position: "center center", previewAspect: "1234 / 712", width: 1234, height: 712 },
+  { title: "The Dreadlocks Salon", type: "Salon / Oakland", scope: "Strategy, UX/UI, development, booking journey", image: "/portfolio/dreadlocks-salon.png", url: "https://dreadlockssalon.com/", position: "center top", previewAspect: "1905 / 848", width: 1905, height: 848 },
+  { title: "Party Bus R Us", type: "Hospitality / DMV", scope: "Website and booking experience", image: "/portfolio/partybus-r-us.png", url: "https://www.partybusrus.com/", position: "center 9%", previewAspect: "1905 / 848", width: 1905, height: 848 },
+  { title: "Sodiq Yusuff MMA", type: "Sports / Academy", scope: "Brand platform and website", image: "/portfolio/sodiq-yusuff.png", url: "https://sodiqyusuffmma.com/", position: "center 12%", previewAspect: "1905 / 848", width: 1905, height: 848 },
+  { title: "Majestic Contracting", type: "Design / Build / Renovate", scope: "Website and motion direction", image: "/portfolio/majestic-contracting-preview.png", url: "https://majesticdbr.com/", position: "center top", previewAspect: "1234 / 712", width: 1234, height: 712 },
+  { title: "Magic Coils", type: "Hair care / Commerce / Campaign", scope: "Strategy, website, e-commerce, content, motion", image: "/portfolio/magic-coils-updated.webp", url: "/case-studies/magic-coils/", position: "center top", previewAspect: "1905 / 848", width: 1905, height: 848 },
 ];
 
 const revivals = [
@@ -96,6 +97,7 @@ export default function WorkPage() {
         <nav className="work-jump-links" aria-label="Explore the work"><a href="#websites">Websites</a><a href="#campaigns">Campaigns + film</a><a href="#content-revival">Photo revival</a><a href="#case-studies">Case studies</a></nav>
       </header>
 
+      <WorkPicker />
       <section className="work-index section-pad" id="websites" data-track-exposure="portfolio_view" aria-labelledby="work-index-title">
         <header className="work-index-head"><span className="kicker">The complete gallery</span><h2 id="work-index-title">SELECTED<br /><em>WORLDS.</em></h2><p>Explore the websites first. Then go deeper into the campaign films, content and decisions behind them.</p></header>
         <div className="work-index-grid">
@@ -103,10 +105,11 @@ export default function WorkPage() {
             <article className="work-index-card" key={project.title}>
               <a href={project.url} {...(project.url.startsWith("/") ? {} : { target: "_blank", rel: "noreferrer" })} data-track="portfolio_click" data-project={project.title}>
                 <div className="work-index-media" style={{ aspectRatio: project.previewAspect }}>
-                  {project.title === "I.C. Beauty" ? <ICBeautyPreview /> : project.title === "All Things Locs" ? <AllThingsLocsPreview /> : <Image className="website-preview-image" src={project.image} alt={`${project.title} website preview`} width={project.width} height={project.height} sizes="(max-width: 760px) 100vw, 50vw" unoptimized style={{ objectPosition: project.position }} />}
-                  <span>{project.url.startsWith("/") ? "View case study" : "View live"} <ArrowUpRight aria-hidden="true" /></span>
+                  {project.title === "I.C. Beauty" ? <ICBeautyPreview /> : <Image className="website-preview-image" src={project.image} alt={`${project.title} website preview`} width={project.width} height={project.height} sizes="(max-width: 760px) 100vw, 50vw" unoptimized style={{ objectPosition: project.position }} />}
                 </div>
-                <div className="work-index-info"><span>{String(index + 1).padStart(2, "0")}</span><div><h3>{project.title}</h3><p>{project.type}</p><small>{project.scope}</small>{"status" in project && <p className="project-status">{project.status}</p>}{"note" in project && <p className="project-context">{project.note}</p>}{project.title === "Beverly's of Nashville" && <p className="project-context">Earlier website shown. The live site now presents Teddy Chisom, The Hair Care King, at Beverly’s.</p>}</div></div>
+                <div className="work-index-info"><span>{String(index + 1).padStart(2, "0")}</span><div><h3>{project.title}</h3><p>{project.type}</p><small>{project.scope}</small>{"status" in project && <p className="project-status">{project.status}</p>}{"note" in project && <p className="project-context">{project.note}</p>}{project.title === "Beverly's of Nashville" && <p className="project-context">Earlier website shown. The live site now presents Teddy Chisom, The Hair Care King, at Beverly’s.</p>}
+                  <span className="work-link-label">{project.url.startsWith("/") ? "View case study" : "Visit website"} <ArrowUpRight aria-hidden="true" size={16} /></span>
+                </div></div>
               </a>
             </article>
           ))}
@@ -230,7 +233,7 @@ export default function WorkPage() {
       </section>
 
       <PageSoundtrack src="/audio/soul-trapped.mp3" title="Soul Trapped" />
-      <SiteFooter />
+      <div className="section-pad"><a className="studio-proof-link" href="/studio-services/">View campaign films, workflows and app demos</a></div><SiteFooter />
     </main>
   );
 }

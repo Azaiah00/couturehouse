@@ -88,3 +88,28 @@ test("arts case study has a live destination and both portfolio paths stay curre
   assert.ok(page.includes('href="https://www.emblazonarts.com/"'));
   assert.match(page,/24 redirects/);
 });
+
+test("creative project links connect to examples and preserve booking paths", async () => {
+  const page = await read('studio-services/index.html');
+  for(const link of ['/booking-suite/', '/services/salon-website-design/', '/services/#service-motion-title','?service=video','?service=workflows','?service=apps','?service=creative&amp;inquiry=agency']) assert.ok(page.includes(link),link);
+  for(const route of ['', 'services/', 'organizations/', 'work/']) assert.ok((await read(route+'index.html')).includes('/studio-services/'));
+  assert.ok((await read('services/index.html')).includes('id="service-motion-title"'));
+  assert.doesNotMatch(page,/fred-form-bid-cloud|linkedin.com|magiccoils.net|emblazonartss@/i);
+});
+
+test("gallery has unique projects, live destinations and matching current previews", async () => {
+  const gallery = await read("work/index.html");
+  const cards = [...gallery.matchAll(/<article class="work-index-card".*?<\/article>/gs)].map(match=>match[0]);
+  assert.equal(cards.length,13);
+  assert.equal(new Set(cards.map(card=>card.match(/href="([^"]+)"/)?.[1])).size,cards.length);
+  for(const [url, asset] of [["luxury-tresses.com","luxury-tresses"],["dmvhomedecisions.com","dmv-home-decisions"],["the2titexperience.com","the2titexperience"],["washingtonwizkids.com","washington-wizkids"]]){
+    const card=cards.find(card=>card.includes('href="https://'+url+'/"'));
+    assert.ok(card?.includes(asset+'-dec26'),url);
+    assert.match(card,/Visit website/);
+  }
+  for(const path of ['', 'organizations/', 'work/']){
+    const html=await read(path+"index.html");
+    assert.doesNotMatch(html,/divine[ -]textures|og[ -]?barnes|two-tit-experience\.png/i);
+    assert.match(html,/the2titexperience-dec26/);
+  }
+});

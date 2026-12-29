@@ -7,9 +7,9 @@ import MotionControl from "./MotionControl";
 import Analytics from "./Analytics";
 import StructuredData from "./StructuredData";
 
-const title = "Couture House Co. | Websites, Apps & Digital Experiences";
+const title = "Couture House Co. | Websites, Video, Apps & Automation";
 const description =
-  "Distinctive websites, online stores, apps and automation for brands and organizations. Explore real projects and meet the team behind Couture House Co.";
+  "Websites and booking for salons and beauty brands. Campaign films, apps and workflow automation for businesses, organizations and agency partners.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://couturehouse.co"),

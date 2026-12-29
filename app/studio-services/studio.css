@@ -1,0 +1,51 @@
+.studio-offers .studio-block { display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:7vw;align-items:center;padding:clamp(3rem,7vw,8rem) 6vw;scroll-margin-top:112px;border-bottom:1px solid #aaa99c }
+.studio-offers .studio-night,.studio-offers .studio-lead{background:#131413;color:#f4f1e8}
+.studio-offers .studio-lead{padding-top:clamp(7rem,12vw,12rem)}
+.studio-block :is(h1,h2,h3,blockquote){letter-spacing:-.045em;line-height:1.03;font-family:var(--serif);font-weight:400;margin:1.2rem 0;text-wrap:balance}
+.studio-block h1{font-size:clamp(3.4rem,6.8vw,8.4rem)}
+.studio-block h2{font-size:clamp(2.7rem,5vw,6.6rem)}
+.studio-block h3,.studio-block blockquote{font-size:clamp(1.7rem,2.5vw,3.2rem)}
+.studio-block p{max-width:48ch;line-height:1.56;margin:1rem 0;font-size:clamp(1rem,1.14vw,1.35rem)}
+.studio-block :is(a,button){min-height:48px;display:inline-flex;align-items:center;gap:.7rem;justify-content:space-between;font-weight:600;line-height:1.4}
+.studio-index a,.studio-text{font-size:clamp(1rem,1.42vw,1.5rem);width:100%;padding:1em 0;border-top:1px solid}
+.studio-block .studio-action{margin-top:1rem;padding:.8em 1.35em;background:#141614;color:#fff;font-size:1rem}
+:is(.studio-night,.studio-lead) .studio-action,.sample-box{background:#f3f0e7;color:#151714}
+.studio-block :is(a,button):focus-visible {outline:3px solid #1168d8;outline-offset:4px;box-shadow:0 0 0 4px white}
+.studio-block a:hover{text-decoration:underline;text-underline-offset:.2em}
+.studio-block .campaign-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.campaign-pair img{width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#151515}
+.campaign-pair span{grid-column:1/-1;padding:.7rem 0 1.25rem}
+.sample-box{padding:clamp(1.25rem,3.4vw,3rem)}
+.sample-box h3{margin-top:0}
+.sample-box [role=status]{border-block:1px solid #686c65;margin:1rem 0}
+.sample-box [role=status] strong{color:#304f38}
+.trial-options{display:flex;gap:8px;flex-wrap:wrap}
+.trial-options button{color:#151714;font-size:.95rem;border:1px solid #313332;padding:.6rem .85rem;cursor:pointer;background:transparent}
+.trial-options button:is(:hover,[aria-pressed=true]){background:#222922;color:white}
+@media(max-width:800px){
+ .studio-offers .studio-block{grid-template-columns:minmax(0,1fr);gap:2rem}
+ .studio-block h1{font-size:clamp(3rem,12.7vw,6rem)}
+ .studio-block h2{font-size:clamp(2.4rem,10.5vw,5rem)}
+ .studio-block .kicker{line-height:1.6}
+}
+.studio-offers :is(.studio-lead,.studio-night) .kicker {color:#dcf866}
+.studio-block .brief-download{display:flex;width:fit-content;text-decoration:underline;text-underline-offset:.3rem;margin-top:.7rem}
+.studio-block .sound-desk{min-width:0;border-block:1px solid #85877b;padding:2rem 0}
+.sound-desk audio{width:100%;display:block;margin:2rem 0}
+.job-board{background:#e4e6d6}
+.job-board h4{font:400 clamp(1.4rem,2.2vw,2rem)/1.2 var(--serif);margin-block:1rem}
+.job-board h3{margin-top:1rem}
+.agency-intro .agency-proof{display:grid;grid-template-columns:minmax(0,1fr);margin:0 auto;max-width:25rem;gap:.9rem}
+.agency-proof img{display:block;width:100%;height:auto;object-fit:contain}
+.agency-proof figcaption{font-size:.92rem;line-height:1.5}
+.agency-proof a{color:#dcf866}
+.agency-scopes{padding:clamp(3rem,7vw,8rem) 6vw}
+.agency-scopes h2{font:400 clamp(2.5rem,5vw,6rem)/1.05 var(--serif);letter-spacing:-.04em;margin:1.25rem 0 2.5rem}
+.agency-scopes article{padding:2rem 0;border-top:1px solid #a8ab98;display:grid;grid-template-columns:3rem 1fr 1.25fr 1fr;gap:3vw;align-items:start}
+.agency-scopes article h3{font:400 clamp(1.7rem,2.4vw,3rem)/1.08 var(--serif);letter-spacing:-.045em;margin:0}
+.agency-scopes article p{line-height:1.6;margin:0}
+.agency-scopes article a{width:100%;min-height:46px;padding:.6rem 0;display:flex;align-items:center;justify-content:space-between;gap:.8rem;border-bottom:1px solid #8b907e;line-height:1.4;font-weight:600}
+.agency-scopes a:focus-visible{outline:3px solid #1744b0;outline-offset:4px}
+.agency-scopes a:hover{text-decoration:underline}
+.agency-scopes svg,.studio-block svg{flex-shrink:0}
+@media(max-width:930px){.agency-scopes article{grid-template-columns:2rem minmax(0,1fr);gap:1rem}.agency-scopes article :is(p,div){grid-column:2}.agency-scopes article>span{align-self:center}}

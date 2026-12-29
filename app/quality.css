@@ -97,3 +97,25 @@ main :where(section, article, header, figure, div) { min-width: 0; }
 @media (min-width: 761px) and (max-width: 1000px) {
   .service-detail-title h2 { font-size: 2.5rem; overflow-wrap: anywhere; }
 }
+
+/* Use the local surface color even when the surrounding layout is dark. */
+.commerce-callout > .kicker,
+.service-landing-problem > .kicker,
+.revival-service-copy > .kicker,
+.booking-suite-hero > div > .kicker,
+.booking-suite-close > .kicker,
+.booking-suite-compare > header > .kicker,
+#interactive-demo > header > .kicker,
+.booking-suite-teaser-copy > .kicker,
+.booking-suite-teaser-copy,
+.booking-suite-teaser-ui > div {
+  color: #161611;
+}
+.studio-editorial-copy > .kicker { color: #f1eee7; }
+.commerce-callout > h2 > em,
+#service-motion-title > em,
+.service-motion-grid figcaption > span,
+#belief > h2 > em { color: #922d17; }
+.revival-service-copy > small { color: #55524f; }
+.work-index-info small { display: block; line-height: 1.55; margin-top: .4rem; }
+.work-index-card .work-link-label { display: flex; width: fit-content; }

@@ -44,16 +44,17 @@ const featuredProjects = [
   },
   {
     number: "04",
-    title: "All Things Locs",
+    title: "The2TiteXperience",
     eyebrow: "Natural hair / Oakland",
-    image: "/portfolio/two-tit-experience.png",
-    video: "/portfolio/all-things-locs-hero.mp4",
+    image: "/portfolio/the2titexperience-dec26.webp",
+    width: 1440,
+    height: 900,
     position: "center top",
     fit: "contain" as const,
-    previewAspect: "16 / 9",
+    previewAspect: "8 / 5",
     url: "https://the2titexperience.com/",
     summary:
-      "A warm, personality-rich experience that turns specialist loc care, education and service discovery into one inviting digital home.",
+      "Clients can see each stylist’s work, compare loc services and follow the right booking link for Taé, Funmi or Linda.",
     role: ["Brand experience", "Web design", "Development", "Service journey"],
   },
 ];
@@ -84,7 +85,7 @@ const services = [
     number: "04",
     title: "Content",
     description:
-      "Campaign concepts, motion, original music and visual stories built to work together—not disappear after one post.",
+      "Short-form video edits, campaign graphics and original music for the next launch and the stories that follow.",
     tags: ["Creative direction", "Campaigns", "Motion", "Music creation"],
   },
 ];
@@ -146,7 +147,7 @@ export default function Home() {
         <p>Selected work for brands building memorable things</p>
         <div>
           <span>MAGIC COILS</span><i><Sparkles aria-hidden="true" /></i><span>BEVERLY&apos;S</span><i><Sparkles aria-hidden="true" /></i>
-          <span>THE DREADLOCKS SALON</span><i><Sparkles aria-hidden="true" /></i><span>DIVINE TEXTURES</span><i><Sparkles aria-hidden="true" /></i>
+          <span>THE DREADLOCKS SALON</span><i><Sparkles aria-hidden="true" /></i><span>LUXURY TRESSES</span><i><Sparkles aria-hidden="true" /></i>
           <span>MAJESTIC</span><i><Sparkles aria-hidden="true" /></i><span>SODIQ YUSUFF</span>
         </div>
       </section>
@@ -221,7 +222,7 @@ export default function Home() {
               <div className="browser-bar" aria-hidden="true">
                 <i /><i /><i /><span>{project.url.replace("https://", "").replace(/\/$/, "")}</span>
               </div>
-              {project.title === "All Things Locs" ? (
+              {project.title === "The2TiteXperience" ? (
                 <AllThingsLocsPreview />
               ) : (
                 <Image
@@ -261,10 +262,9 @@ export default function Home() {
       <section className="services section-pad" id="services">
         <header className="services-intro" data-reveal>
           <span className="kicker">What you can build with us</span>
-          <h2>One studio.<br />A full digital world.</h2>
+          <h2>One studio.<br />From booking to broadcast.</h2>
           <p>
-            Bring us the idea, the bottleneck or the next chapter. We shape the
-            right mix of design, content and systems around it.
+            Book clients, launch a campaign or organize incoming requests. Start with the task you need to get right.
           </p>
         </header>
         <div className="service-list">
@@ -281,6 +281,8 @@ export default function Home() {
         </div>
         <a className="services-page-link" href="/services/" data-reveal>Explore services in detail <ArrowUpRight className="link-icon" aria-hidden="true" /></a>
       </section>
+
+      <section className="partner-section section-pad home-studio-examples"><span className="kicker">For brands and organizations</span><h2>From film to follow-up.</h2><p>Watch two campaign edits, test a sample inquiry and see how we prototype a booking experience.</p><a className="studio-proof-link" href="/studio-services/">See video, automation and apps <ArrowUpRight aria-hidden="true" /></a></section>
 
       <section className="brand-poster section-pad" aria-label="Couture House editorial campaign">
         <a href="/studio/" className="brand-poster-frame" data-reveal>

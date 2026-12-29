@@ -1,0 +1,26 @@
+# December 28 preview
+
+The private version adds production and technology work to the beauty portfolio. Preserve the separate salon routes and existing identity. The inquiry still goes through the same Netlify form. There has been no production release.
+
+## What passed locally
+
+- The static Netlify build, TypeScript and targeted lint passed. The release and HTML suites passed all 14 tests.
+- On Chromium and WebKit, tested home, agency, work, studio services, organizations, services, project inquiry and booking suite at 320, 390, 768 and 1440 CSS pixels. All 64 combinations stayed within the viewport.
+- Tested keyboard use, selection, workflow reset, staff tasks and inquiry routing. Simulated a failed submission followed by a success in both browsers. No live delivery was attempted.
+- Corrected two contrast findings. Ten Chromium automated accessibility checks on the five key pages at 390 and 1440 passed under the selected rules. No accessibility certification is implied.
+- Reviewed the one-page profile, links and content against public case studies. The examples in the interactive desk are fictional. No private pitches, client records or contacts belong in the public build.
+
+## Before release
+
+1. Fred approves the public wording, existing media rights and profile. Azaiah checks for upstream changes, merges into the studio repository and keeps a rollback version.
+2. Check the portfolio, keyboard, motion preferences, booking, audio and video on a phone and with a screen reader. Test the deployed form with permission and confirm receipt.
+3. Verify the domain, redirects, static pages, missing-page behavior, search metadata, robots, sitemap, privacy and existing analytics on the approved release. Retest the public booking and inquiry routes.
+4. Count qualified inquiries by service and compare them with actual bookings after a month. A click or a form test cannot establish a sale.
+
+## Release check, December 28
+
+Fred approved publication and named the portfolio changes. The independent release folder matched the production commit f74b2fb byte for byte before applying this extension. The approved source and the previous version remain in Git. Use a forward correction in the production branch for any subsequent issue.
+
+The final local build passed all 17 tests including the analytics queue and current gallery checks. TypeScript and lint on changed components passed. All 22 declared routes had unique titles, self-canonicals, search descriptions, social metadata and sitemap entries. Checked 1,297 internal references including anchors and assets. All 13 external destinations returned HTTP 200. An HTTP response does not prove a booking or sale.
+
+Chromium and WebKit checked all 22 pages at 320, 390, 768 and 1440 CSS pixels with reduced motion. The 176 checks passed with no horizontal page overflow. The expanded contrast check found seven affected pages. After correcting surface-specific colors and the desktop wordmark, all 44 selected axe checks passed. Tested keyboard activation, a gallery accessibility tree, the booking demo, customization, audio and video playback, service routing, workflow decisions, reset and local error and success responses. The test used synthetic data only. These results cover emulated sizes. Hardware, human screen reader use and visitor performance data need separate confirmation. Recheck production delivery after publication.

@@ -9,22 +9,20 @@ export default function BeautyFirstHero() {
 
       <div className="beauty-first-layout">
         <div className="beauty-first-copy">
-          <p className="beauty-first-eyebrow">A digital studio with beauty at heart</p>
+          <p className="beauty-first-eyebrow">Creative design + technology studio</p>
           <h1 id="beauty-first-title" aria-label="Distinctive websites. Clear next moves.">
             <span>Distinctive<br />websites.</span>
             <em>Clear next<br />moves.</em>
           </h1>
           <p className="beauty-first-intro">
-            Websites, booking experiences and online stores for salons,
-            stylists and beauty brands. Built around your artistry and the
-            people you serve.
+            Websites and booking for salons, stylists and beauty brands. Campaign films, apps and automation for businesses and organizations.
           </p>
           <div className="beauty-first-actions">
-            <a className="beauty-first-primary" href="#work">Explore our work</a>
+            <a className="beauty-first-primary" href="/work/">Explore our work</a>
             <a className="beauty-first-secondary" href="/start-a-project/">Start a project</a>
           </div>
           <p className="beauty-first-partners">
-            We also partner with <a href="/organizations/">organizations and agencies.</a>
+            <a href="/studio-services/">Studio services</a> <span aria-hidden="true">/</span> <a href="/agency-partners/">Agencies</a> <span aria-hidden="true">/</span> <a href="/organizations/">Organizations</a>
           </p>
         </div>
 

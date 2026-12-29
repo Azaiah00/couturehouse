@@ -96,6 +96,7 @@ export default function ServicesPage() {
         <a href="/services/shopify-ecommerce/">Explore Shopify e-commerce <ArrowUpRight aria-hidden="true" /></a>
       </section>
 
+      <div className="section-pad"><a className="studio-proof-link" href="/studio-services/">Explore video editing, AI workflows and apps <ArrowUpRight aria-hidden="true" /></a></div>
       <section className="service-motion-showcase section-pad" aria-labelledby="service-motion-title">
         <header className="service-motion-head">
           <span className="kicker">Content creation / Sacrificial Conversations</span>

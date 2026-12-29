@@ -1,5 +1,17 @@
 # Changelog
 
+## December 28, 2026 / Studio and gallery release
+
+Made agency, editing, software and workflow examples accessible alongside salon work. Refreshed the [gallery](docs/02-SOURCE-LEDGER.md) with four public site captures and removed two projects. Moved links clear of the screenshots. Improved contrast on seven pages and checked mobile gallery labels, booking, forms and media across both engines.
+
+## December 28, 2026 / Private review
+
+Buyers asking for production or workflow support needed a direct path to evidence and a relevant brief. Added agency partnerships, a filterable portfolio, a fictional project board and a one-page capabilities statement. Kept the salon and beauty routes visible. Corrected the contrast of the service labels and tested the private build. See [release checks](docs/04-LAUNCH-READINESS.md) before publishing.
+
+## December 24, 2026 / Preview only
+
+Added a studio services route so campaign, workflow and app buyers can try a task and select the right inquiry without losing the salon and beauty paths. Includes a fictional workflow exercise, links to published work, contact routing and route regression checks. The public website has not been changed.
+
 ## December 16, 2026
 
 Reduced unused hero space on case studies so mobile visitors reach the work earlier.

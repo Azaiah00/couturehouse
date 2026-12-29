@@ -1,15 +1,15 @@
 [
   {
     "path": "/",
-    "lastmod": "2026-12-16"
+    "lastmod": "2026-12-28"
   },
   {
     "path": "/work/",
-    "lastmod": "2026-12-16"
+    "lastmod": "2026-12-28"
   },
   {
     "path": "/services/",
-    "lastmod": "2026-12-03"
+    "lastmod": "2026-12-28"
   },
   {
     "path": "/services/salon-website-design/",
@@ -49,7 +49,7 @@
   },
   {
     "path": "/start-a-project/",
-    "lastmod": "2026-12-03"
+    "lastmod": "2026-12-28"
   },
   {
     "path": "/privacy/",
@@ -61,7 +61,7 @@
   },
   {
     "path": "/organizations/",
-    "lastmod": "2026-12-16"
+    "lastmod": "2026-12-28"
   },
   {
     "path": "/delivery/",
@@ -78,5 +78,13 @@
   {
     "path": "/case-studies/emblazon-arts/",
     "lastmod": "2026-12-16"
+  },
+  {
+    "path": "/studio-services/",
+    "lastmod": "2026-12-28"
+  },
+  {
+    "path": "/agency-partners/",
+    "lastmod": "2026-12-28"
   }
 ]
