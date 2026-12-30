@@ -161,14 +161,15 @@ test("keeps mobile media previews complete and discoverable", async () => {
     readFile(new URL("../app/studio/page.tsx", import.meta.url), "utf8"),
   ]);
 
-  assert.match(page, /previewAspect:\s*"1905 \/ 848"/);
+  assert.doesNotMatch(page + work, /project\.previewAspect/);
+  assert.match(css, /\.work-index-grid \.work-index-media, \.featured-card \.featured-browser .*aspect-ratio:8 \/ 5/);
   assert.doesNotMatch(page, /Swipe to explore more websites/);
   assert.doesNotMatch(page, /Swipe right to see more products/);
   assert.match(page, /featured-reel-01\.mp4/);
   assert.match(page, /featured-reel-02\.mp4/);
   assert.match(page, /magic-coils-updated\.webp/);
   assert.match(page, /Read the case study/);
-  assert.match(page, /beverlys-feature-2026\.webp/);
+  assert.match(page, /screens\/beverlys\.webp/);
   assert.doesNotMatch(page, /magicpress\.mp4|magic-coils\/reel\.mp4/);
   assert.doesNotMatch(page, /className="product-world-gallery"|className="work-glimpse"|className="more-work"/);
   assert.doesNotMatch(page, /case-hero|case-product case-wide|motion-card-secondary/);
@@ -186,10 +187,10 @@ test("keeps mobile media previews complete and discoverable", async () => {
   assert.doesNotMatch(work, /Blue Loc Extensions|Microloc Installation|Charlotte \/ Long Loc Finish|2titexperience \/ Beaded Loc Finish|2titexperience \/ Long Twist Finish/);
   assert.equal((work.match(/before:\s*"\/work\/photo-revival\//g) ?? []).length, 6);
   assert.match(await readFile(new URL("../app/BeforeAfterSlider.tsx", import.meta.url), "utf8"), /revival-mobile-pair/);
-  assert.match(work, /majestic-contracting-preview\.png/);
+  assert.match(work, /screens\/majestic\.webp/);
   assert.match(work, /magic-coils-updated\.webp/);
   assert.match(work, /View case study for Magic Coils/);
-  assert.match(work, /previewAspect:\s*"1234 \/ 712"/);
+  assert.match(work, /screens\/ic-beauty\.webp/);
   assert.match(css, /\.full-film-frame\s*\{\s*aspect-ratio:\s*16 \/ 9/);
   assert.match(css, /\.featured-browser \.browser-bar\s*\{\s*display:\s*none/);
   assert.match(css, /\.work-asset-landscape\s*\{[^}]*aspect-ratio:\s*2000 \/ 904/s);

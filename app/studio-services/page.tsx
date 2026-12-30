@@ -28,6 +28,7 @@ export default function StudioServices(){
     <div><span className="kicker">01 / Creative production</span><h2>A story in<br/><em>one cut.</em></h2>
     <p>Show the finish of a stylist’s work, a maker’s process or the detail that makes a product different. We edit supplied footage into a vertical story with a clear opening, readable captions and an end card.</p>
     <p>Start with one edit and a review pass. We can also plan a series, design campaign graphics or develop an original audio cue. We confirm usage rights, licensing and formats before production.</p>
+    <a className="studio-text" href="/video-editing/">View the editing portfolio <ArrowUpRight size={18} aria-hidden="true"/></a>
     <Action service="video" label="Plan an edit"/></div>
     <div><a className="campaign-pair" href="/services/#service-motion-title">
       <Image alt="" width={540} height={960} src="/services/sacrificial-conversations-reel-01-poster.webp" unoptimized />
@@ -39,6 +40,7 @@ export default function StudioServices(){
     <div><span className="kicker">02 / AI + workflow automation</span><h2>Give every lead<br/><em>a next step.</em></h2>
     <p>We map the handoffs between your inbox, spreadsheet and team. We start with a sample request and show exactly where a missing field, duplicate or sensitive decision should stop the process.</p>
     <p>For an AI pilot, compare a suggested summary against a human review. Track omissions, corrections and time spent. Keep the manual route if it works better.</p>
+    <a className="studio-text" href="/ai-automation/">Try the interactive inbox demo <ArrowUpRight size={18} aria-hidden="true"/></a>
     <Action label="Map a workflow" service="workflows"/></div>
     <Workflow/>
   </section>

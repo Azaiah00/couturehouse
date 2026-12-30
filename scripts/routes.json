@@ -1,11 +1,11 @@
 [
   {
     "path": "/",
-    "lastmod": "2026-12-28"
+    "lastmod": "2026-12-29"
   },
   {
     "path": "/work/",
-    "lastmod": "2026-12-28"
+    "lastmod": "2026-12-29"
   },
   {
     "path": "/services/",
@@ -61,7 +61,7 @@
   },
   {
     "path": "/organizations/",
-    "lastmod": "2026-12-28"
+    "lastmod": "2026-12-29"
   },
   {
     "path": "/delivery/",
@@ -81,10 +81,18 @@
   },
   {
     "path": "/studio-services/",
-    "lastmod": "2026-12-28"
+    "lastmod": "2026-12-29"
   },
   {
     "path": "/agency-partners/",
     "lastmod": "2026-12-28"
+  },
+  {
+    "path": "/video-editing/",
+    "lastmod": "2026-12-29"
+  },
+  {
+    "path": "/ai-automation/",
+    "lastmod": "2026-12-29"
   }
 ]

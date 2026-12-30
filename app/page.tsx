@@ -5,7 +5,6 @@ import BeautyFirstHero from "./components/BeautyFirstHero";
 import { useEffect } from "react";
 import { ArrowUpRight, Sparkles } from "lucide-react";
 import Image from "./components/StaticImage";
-import AllThingsLocsPreview from "./AllThingsLocsPreview";
 import ClickToPlayVideo from "./ClickToPlayVideo";
 import PageSoundtrack from "./PageSoundtrack";
 import SiteFooter from "./SiteFooter";
@@ -16,12 +15,7 @@ const featuredProjects = [
     number: "02",
     title: "The Dreadlocks Salon",
     eyebrow: "Salon experience / Oakland",
-    image: "/portfolio/dreadlocks-salon.png",
-    position: "center top",
-    fit: "contain" as const,
-    previewAspect: "1905 / 848",
-    width: 1905,
-    height: 848,
+    image: "/portfolio/screens/dreadlocks.webp",
     url: "https://dreadlockssalon.com/",
     summary:
       "A confident, image-led salon experience that turns loc artistry into a clear journey from discovery to booking.",
@@ -31,27 +25,17 @@ const featuredProjects = [
     number: "03",
     title: "Beverly's of Nashville",
     eyebrow: "Legacy salon / Nashville",
-    image: "/portfolio/beverlys-feature-2026.webp",
-    position: "center center",
-    fit: "contain" as const,
-    previewAspect: "1234 / 712",
-    width: 1234,
-    height: 712,
+    image: "/portfolio/screens/beverlys.webp",
     url: "https://beverlysofnashville.com/",
     summary:
-      "A modern digital home for a trusted Nashville salon. Earlier website shown; the live site now presents Teddy Chisom, The Hair Care King, at Beverly’s.",
+      "A digital home for Teddy Chisom, The Hair Care King, where Nashville clients can explore his work and request an appointment.",
     role: ["Creative direction", "Web design", "Development", "Local discovery"],
   },
   {
     number: "04",
     title: "The2TiteXperience",
     eyebrow: "Natural hair / Oakland",
-    image: "/portfolio/the2titexperience-dec26.webp",
-    width: 1440,
-    height: 900,
-    position: "center top",
-    fit: "contain" as const,
-    previewAspect: "8 / 5",
+    image: "/portfolio/screens/the2titexperience-dec26.webp",
     url: "https://the2titexperience.com/",
     summary:
       "Clients can see each stylist’s work, compare loc services and follow the right booking link for Taé, Funmi or Linda.",
@@ -218,25 +202,10 @@ export default function Home() {
 
         {featuredProjects.map((project, index) => (
           <article className={`featured-card ${index % 2 ? "featured-reverse" : ""}`} data-reveal key={project.title}>
-            <a className="featured-browser" style={{ aspectRatio: project.previewAspect }} href={project.url} target="_blank" rel="noreferrer">
-              <div className="browser-bar" aria-hidden="true">
-                <i /><i /><i /><span>{project.url.replace("https://", "").replace(/\/$/, "")}</span>
-              </div>
-              {project.title === "The2TiteXperience" ? (
-                <AllThingsLocsPreview />
-              ) : (
-                <Image
-                  className="website-preview-image"
-                  src={project.image}
-                  alt={`${project.title} website preview`}
-                  width={project.width}
-                  height={project.height}
-                  sizes="(max-width: 760px) 100vw, 65vw"
-                  unoptimized
-                  style={{ objectPosition: project.position, objectFit: project.fit ?? "cover" }}
-                />
-              )}
-              <span className="featured-view">View live <ArrowUpRight aria-hidden="true" /></span>
+            <a className="featured-browser" href={project.url} target="_blank" rel="noreferrer">
+              <Image className="website-preview-image" src={project.image}
+                alt={project.title === "The2TiteXperience" ? "The All Things Locs team page showing three Oakland stylists" : project.title+" website preview"}
+                sizes="(max-width: 760px) 100vw, 65vw" />
             </a>
             <div className="featured-copy">
               <span>{project.number}</span>

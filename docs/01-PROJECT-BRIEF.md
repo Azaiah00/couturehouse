@@ -10,3 +10,6 @@ Fred owns wording, rights, project scope and release sign-off. Azaiah checks the
 - https://couturehouse.co/services/#service-motion-title and https://couturehouse.co/case-studies/sacrificial-conversations/ provide public films, graphic design and commerce. The Saxuation is already the chosen public homepage track.
 - https://couturehouse.co/case-studies/emblazon-arts/ and https://couturehouse.co/case-studies/majestic-contracting/ document launch and service journeys. https://couturehouse.co/booking-suite/ is a demo.
 - Private pitch clips, personal projects, commercial audio masters, customer records, client credentials and private business systems stay outside the web build. No conversion or sales claims. Any AI use in the sample workflow is illustrative. All decisions use local logic.
+
+## December 29 • Studio previews
+Let a producer inspect individual edits and an operations lead try a review workflow. Retain the studio typography, film framing and project inquiry routes. Fred owns sample selection and permission decisions. Azaiah reviews technical scope. The studio maintains the pages through code review and controls release. No new CMS, hosting plan, production API, storage or support commitment.

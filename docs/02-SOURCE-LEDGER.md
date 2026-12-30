@@ -10,3 +10,11 @@ Fred selected these studio projects for publication. The gallery uses first-scre
 | Washington WizKids | [Sports media](https://washingtonwizkids.com/) | Newsroom, podcast and team data |
 
 Removed OG Barnes and Divine Textures from current public selections. Keep the Magic Coils case study internal to this site. Do not treat portfolio inclusion as procurement reference consent.
+
+## December 29 • Studio previews
+
+- The two Sacrificial Conversations clips and poster files reuse the [published service examples](https://couturehouse.co/services/#service-motion-title) from the existing site. The on-screen durations round the 10.054 and 15.069 second files.
+- Additional footage is available through a local review server only. No new filming, retiming or client publication is part of these previews.
+- The inbox uses 15 invented training examples and four fictional scenarios. Routing runs in the browser. Values and approval states describe a demonstration. No external provider or customer inbox participates.
+
+December 29 gallery refresh uses high density, uniform 8:5 browser screenshots from public portfolio destinations. All Things Locs shows its team. The archived Magic Coils case study and the last working Washington WizKids preview retain existing sources. The two campaign edits remain the only public videos on the editing page.
