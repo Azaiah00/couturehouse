@@ -50,3 +50,11 @@ test("all gallery previews reserve the same frame, with a sharp team still and a
    if(i!==3)assert.ok(w>=2560&&markup.includes('1920w'),"high density card "+i);
  }
 });
+
+test("the final standalone website card shares the same bounded gap as the grid on ultrawide screens",async()=>{
+  const css=await readFile(new URL("../app/globals.css",import.meta.url),"utf8");
+  const rules=css.split("\n").filter(s=>s.includes('var(--preview-gap)'));
+  assert.equal(rules.length,2);
+  assert.ok(rules[0].includes('.work-index-grid {') && rules[1].includes('article:last-child:nth-child(odd) > a'));
+  assert.ok(rules.every(rule=>rule.includes('grid-template-columns: repeat(2, minmax(0,1fr))')));
+});
